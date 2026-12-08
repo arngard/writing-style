@@ -9,6 +9,9 @@ description: 작업의 계층 구조와 다음 작업 포인터
 
 > 작업의 계층 구조와 다음 작업 포인터. 노드 유형, 표기, 갱신 규칙, 삭제 규칙은 [task-tree.md](AGENTS/epistemic-rules/task-tree.md)에 있다.
 
+- [/] 스캐폴드 cfc8a4f(도구 안내의 분량 정리와 그 끊긴 절 참조 수정)를 흡수한다
+  - 브랜치: chore/261209-upstream-sync-cfc8a4f (워크트리: ../writing-style.worktrees/chore-261209-upstream-sync-cfc8a4f)
+
 - [ ] 스캐폴드 시간성 규범의 동결 조항을 소급 적용에 맞춰 개정하도록 상류에 올린다
   - 설명: `@arngard` 2026-11-21 결정. 종결된 문서도 규약에 어긋난 부분은 소급해 규약에 맞추고, 규약이 그 문서에 두지 않기로 한 내용도 걷는다. 상속 `document-temporality.md` "날짜 프리픽스의 의미와 종결 신호"는 종결 문서에 의미 내용을 바꾸지 않는 편집만 허용해 이 범위와 어긋난다. 개정이 들어오면 약식 규칙 자리 표에 시간성 규범을 올린다.
 
