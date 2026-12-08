@@ -9,7 +9,7 @@ description: 작업의 계층 구조와 다음 작업 포인터
 
 > 작업의 계층 구조와 다음 작업 포인터. 노드 유형, 표기, 갱신 규칙, 삭제 규칙은 [task-tree.md](AGENTS/epistemic-rules/task-tree.md)에 있다.
 
-- [/] 스캐폴드 cfc8a4f(도구 안내의 분량 정리와 그 끊긴 절 참조 수정)를 흡수한다
+- [x] 스캐폴드 cfc8a4f(도구 안내의 분량 정리와 그 끊긴 절 참조 수정)를 흡수한다
   - 브랜치: chore/261209-upstream-sync-cfc8a4f (워크트리: ../writing-style.worktrees/chore-261209-upstream-sync-cfc8a4f)
 
 - [ ] 스캐폴드 시간성 규범의 동결 조항을 소급 적용에 맞춰 개정하도록 상류에 올린다
