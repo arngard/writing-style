@@ -1,7 +1,7 @@
 ---
 date created: 2026-11-23
 date modified: 2026-11-23
-tags: [architecture, 평서문, 규약, 참조]
+tags: [specification, 평서문, 규약, 참조]
 description: 평서문 기록 규약의 참조 규칙 문서. 본문 링크 우선, 표지 세 가지(ref:, sub:, see:)의 판정과 형태, 참조의 자리, 지시어 조준과 부분 지칭, 코드 주석, 표지 생략, 옛 표기 cf., ref.의 교정
 ---
 

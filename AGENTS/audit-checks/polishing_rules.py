@@ -5,7 +5,7 @@
 읽기만 한다.
 
 검사:
-1. 규칙 이름: 규칙 문서(epistemic-structure/architecture/plain-prose-rules/*.md) 가운데
+1. 규칙 이름: 규칙 문서(epistemic-structure/specification/plain-prose-rules/*.md) 가운데
    이름 붙은 절이 하나라도 있는 문서에서, 이름 없는 `##` 절(누락)과 케밥 케이스가 아닌
    이름을 위반으로 낸다. 같은 이름이 둘 이상이면(중복) 위반이다.
 2. 후보 검출 패턴: 컴파일되지 않는 정규식과 정규식 없는 `### 후보 검출 패턴`은 위반이다.

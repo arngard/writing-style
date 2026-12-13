@@ -1,6 +1,6 @@
 <!-- 생성 파일이다. 손으로 고치지 않는다. 설명은 각 문서 front matter의 description과 폴더의 INDEX.yaml에서 고친 뒤 생성 도구 build_index.py로 다시 만든다. -->
 
-# epistemic-structure/architecture/plain-prose-rules 색인
+# epistemic-structure/specification/plain-prose-rules 색인
 
 - [bullets-and-prose.md](bullets-and-prose.md) - 평서문 기록 규약의 개조식 규칙 문서. 개조식과 줄글을 내용의 구조와 담는 틀로 가르는 기준과 판정법
 - [composition.md](composition.md) - 평서문 기록 규약의 구성 규칙 문서. 결론 앞 요약과 본문 보존, 겹침과 정보 없는 문장, 소개 문장의 단순화, 명세의 범위, 위험의 자리, 산출물과 질문의 위치, 요약과 전재의 정보 보존, 사실과 의견 구분

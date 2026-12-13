@@ -7,7 +7,7 @@ description: 정식 규약을 글에 적용하는 하위 프로젝트의 구성,
 
 # 윤문 도구
 
-평서문 기록 규약을 실제 글에 적용하는 수단을 모은 하위 프로젝트다. 규칙 본문은 [plain-prose-rules/](../../epistemic-structure/architecture/plain-prose-rules/)의 규칙 문서에 있고, 이 폴더는 그 규칙을 검출하고 고치고 검토하는 데 쓰는 자료와 도구와 절차를 담는다.
+평서문 기록 규약을 실제 글에 적용하는 수단을 모은 하위 프로젝트다. 규칙 본문은 [plain-prose-rules/](../../epistemic-structure/specification/plain-prose-rules/)의 규칙 문서에 있고, 이 폴더는 그 규칙을 검출하고 고치고 검토하는 데 쓰는 자료와 도구와 절차를 담는다.
 
 ## 구성
 

@@ -42,7 +42,7 @@ importance 상: 이 레포의 규약은 사용자의 다른 모든 글쓰기와 
 
 ### 외부 독자
 
-다른 레포의 윤문 에이전트가 이 레포를 기준으로 읽는다. 그래서 규약은 이 레포의 다른 문서를 모두 읽지 않아도 그 자체로 이해되게 쓰고, 진입점 [README.md](../../README.md)에서 닿게 둔다. 배치 명세는 [architecture/category-placement.md](../architecture/category-placement.md)다.
+다른 레포의 윤문 에이전트가 이 레포를 기준으로 읽는다. 그래서 규약은 이 레포의 다른 문서를 모두 읽지 않아도 그 자체로 이해되게 쓰고, 진입점 [README.md](../../README.md)에서 닿게 둔다. 배치 명세는 [specification/category-placement.md](../specification/category-placement.md)다.
 
 ## 참고
 

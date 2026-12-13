@@ -7,7 +7,7 @@
 - INPUT은 파일 경로나 '-'(표준 입력)다. 없으면 표준 입력을 읽는다. UTF-8만 받는다.
 - 위반(violation): 기계 규칙(<루트>/implementation/polishing/mechanical/*.json)이
   산문 영역에서 고칠 곳. fix.py가 바꿀 곳과 같다.
-- 후보(candidate): 규칙 문서(<루트>/epistemic-structure/architecture/plain-prose-rules/)
+- 후보(candidate): 규칙 문서(<루트>/epistemic-structure/specification/plain-prose-rules/)
   의 이름 붙은 규칙 절 `### 후보 검출 패턴` 코드 블록의 정규식(한 줄에 하나)이
   일치한 곳. 모든 영역에서 찾고 영역 이름을 함께 보고한다. 고칠지는 의미 검토가 정한다.
 - 대상이 레포 루트 바로 아래 reference/<자료> 안의 원본이면 아무것도 보고하지 않는다.

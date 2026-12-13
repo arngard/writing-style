@@ -1,7 +1,7 @@
 ---
 date created: 2026-10-21
 date modified: 2026-11-23
-tags: [architecture, 평서문, 규약, 윤문]
+tags: [specification, 평서문, 규약, 윤문]
 description: 평서문 기록의 정식 규약. 절마다 원리 요지와 규칙 문서 링크를 둔다. 어휘, 문장, 서식, 개조식과 줄글, 참조, 구성, 요약, 사실과 의견 구분, 문서 시간성, 기존 글 수정, 자연스러움 검토
 ---
 

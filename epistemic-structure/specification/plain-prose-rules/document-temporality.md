@@ -1,7 +1,7 @@
 ---
 date created: 2026-11-21
 date modified: 2026-11-23
-tags: [architecture, 평서문, 규약, 시간성]
+tags: [specification, 평서문, 규약, 시간성]
 description: 평서문 기록 규약의 문서 시간성 규칙 문서. 진행 중인 문서는 지금의 상태로, 히스토리 문서는 기록 시점의 상태로 쓰고, 이유와 서사는 그 상태를 설명하는 데 필요할 때만 남긴다
 ---
 

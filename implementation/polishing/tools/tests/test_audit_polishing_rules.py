@@ -45,7 +45,7 @@ class AuditExtensionTest(unittest.TestCase):
         self.fx.rules("vocabulary", "# 어휘\n\n## 옛 절\n\n본문\n")
         self.fx.copy_marker_form()
         self.fx.write("implementation/polishing/README.md",
-                      "[규칙](../../epistemic-structure/architecture/plain-prose-rules/reference.md)\n")
+                      "[규칙](../../epistemic-structure/specification/plain-prose-rules/reference.md)\n")
         found = run_ext(self.fx.root)
         self.assertTrue(found)
         self.assertTrue(all(sev == "warning" for sev, _p, _m in found), found)

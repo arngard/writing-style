@@ -46,7 +46,7 @@ REGION_KINDS = (
 # 이 파일은 <루트>/implementation/polishing/tools/ 에 있다.
 TOOLS_DIR = Path(__file__).resolve().parent
 DEFAULT_ROOT = TOOLS_DIR.parents[2]
-RULES_DIR_REL = "epistemic-structure/architecture/plain-prose-rules"
+RULES_DIR_REL = "epistemic-structure/specification/plain-prose-rules"
 EXPLANATIONS_DIR_REL = "implementation/polishing/explanations"
 MECHANICAL_DIR_REL = "implementation/polishing/mechanical"
 POLISHING_DIR_REL = "implementation/polishing"

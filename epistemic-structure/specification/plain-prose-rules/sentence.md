@@ -1,7 +1,7 @@
 ---
 date created: 2026-11-23
 date modified: 2026-11-23
-tags: [architecture, 평서문, 규약, 문장]
+tags: [specification, 평서문, 규약, 문장]
 description: 평서문 기록 규약의 문장 규칙 문서. 평어체와 존댓말, 수사 배제, 한 문장 한 사실, 정한 값의 이유, 지시어의 자기 지칭, 부정의 범위, 날짜와 시간 표기
 ---
 

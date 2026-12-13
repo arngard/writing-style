@@ -1,7 +1,7 @@
 ---
 date created: 2026-11-17
 date modified: 2026-11-23
-tags: [architecture, 평서문, 규약, 구성]
+tags: [specification, 평서문, 규약, 구성]
 description: 평서문 기록 규약의 개조식 규칙 문서. 개조식과 줄글을 내용의 구조와 담는 틀로 가르는 기준과 판정법
 ---
 

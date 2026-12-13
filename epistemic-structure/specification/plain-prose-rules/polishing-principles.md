@@ -1,7 +1,7 @@
 ---
 date created: 2026-11-23
 date modified: 2026-11-23
-tags: [architecture, 평서문, 규약, 윤문]
+tags: [specification, 평서문, 규약, 윤문]
 description: 평서문 기록 규약의 윤문 원칙 규칙 문서. 모든 규칙 문서의 검토자가 함께 읽는다. 기존 글을 고칠 때 원문의 근거를 지키는 법과 자연스러움 검토
 ---
 
