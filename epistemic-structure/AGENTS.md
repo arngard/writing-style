@@ -12,4 +12,4 @@ tags: [epistemic-structure]
 
 덮어쓰기와 보태기 목록:
 
-- 글쓰기 지식의 배치: 상류 [범주 판별](AGENTS/epistemic-rules.md) "판별 규칙"에 보탠다. 글쓰기 지식, 근거, 규정의 자리를 정할 때 판별 규칙을 먼저 따른 뒤 [architecture/category-placement.md](architecture/category-placement.md)의 도메인 배치를 적용한다.
+- 글쓰기 지식의 배치: 상류 [범주 판별](AGENTS/epistemic-rules.md) "판별 규칙"에 보탠다. 글쓰기 지식, 근거, 규정의 자리를 정할 때 판별 규칙을 먼저 따른 뒤 [specification/category-placement.md](specification/category-placement.md)의 도메인 배치를 적용한다.

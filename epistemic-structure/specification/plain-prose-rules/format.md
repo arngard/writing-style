@@ -1,7 +1,7 @@
 ---
 date created: 2026-11-23
 date modified: 2026-11-23
-tags: [architecture, 평서문, 규약, 서식, 부호]
+tags: [specification, 평서문, 규약, 서식, 부호]
 description: 평서문 기록 규약의 서식과 기호 규칙 문서. 서식 강조의 절제, 이모지와 장식 기호 배제, 문장 부호의 ASCII 표기, 부호 자체를 가리키는 표기와 원형을 쓰는 영역, 표의 크기
 ---
 

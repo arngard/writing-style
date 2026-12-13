@@ -20,4 +20,4 @@ description: 윤문의 정의와 이 레포에서의 쓰임
 ## 관련
 
 - see: [formal-and-short-rules.md](formal-and-short-rules.md) - 정식 규약과 약식 규칙
-- see: [architecture/plain-prose-rules.md](../architecture/plain-prose-rules.md) - 평서문 기록 규약
+- see: [specification/plain-prose-rules.md](../specification/plain-prose-rules.md) - 평서문 기록 규약

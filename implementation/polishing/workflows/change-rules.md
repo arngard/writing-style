@@ -13,7 +13,7 @@ description: 규칙, 후보 검출 패턴, 설명, 기계 규칙을 더하거나
 
 | 바꾸는 것 | 고칠 파일 |
 |---|---|
-| 규칙 본문 | 규칙 문서([plain-prose-rules/](../../../epistemic-structure/architecture/plain-prose-rules/))의 그 규칙 절 |
+| 규칙 본문 | 규칙 문서([plain-prose-rules/](../../../epistemic-structure/specification/plain-prose-rules/))의 그 규칙 절 |
 | 새 규칙 | 규칙 문서에 `` ## <규칙 제목> `<규칙 이름>` `` 절. 규칙 이름은 영문 소문자 케밥 케이스이고 레포 전체에서 하나다 |
 | 후보 검출 패턴 | 규칙 절의 `### 후보 검출 패턴` 코드 블록. 한 줄에 정규식 하나를 쓴다 |
 | 기계 규칙 | [mechanical/](../mechanical/)의 JSON 파일과 규칙 절의 `### 기계 규칙` 링크 |

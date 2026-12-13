@@ -21,7 +21,7 @@ First determine the genre of the text. Genres are defined in [epistemic-structur
 
 | Genre | Rule files |
 |-------|------------|
-| Plain-prose records (documents, reports, analyses, commit messages, conversational replies that convey facts and judgments) | [plain-prose-rules.md](epistemic-structure/architecture/plain-prose-rules.md) and its rule documents |
+| Plain-prose records (documents, reports, analyses, commit messages, conversational replies that convey facts and judgments) | [plain-prose-rules.md](epistemic-structure/specification/plain-prose-rules.md) and its rule documents |
 | Retrospectives | None |
 | Creative writing | None |
 | Comments | None |
@@ -32,14 +32,14 @@ When polishing plain-prose records, read the following rule documents at the tim
 
 | Rule document | When to read |
 |---------------|--------------|
-| [polishing-principles.md](epistemic-structure/architecture/plain-prose-rules/polishing-principles.md) | Every polishing pass. Reviewers assigned to other rule documents read it too |
-| [vocabulary.md](epistemic-structure/architecture/plain-prose-rules/vocabulary.md) | When choosing terms, loanwords, words, and abbreviations |
-| [sentence.md](epistemic-structure/architecture/plain-prose-rules/sentence.md) | When checking register, the construction of a single sentence, and date and time notation |
-| [format.md](epistemic-structure/architecture/plain-prose-rules/format.md) | When checking emphasis formatting, symbols, and punctuation |
-| [bullets-and-prose.md](epistemic-structure/architecture/plain-prose-rules/bullets-and-prose.md) | When deciding between bullet points and running prose |
-| [reference.md](epistemic-structure/architecture/plain-prose-rules/reference.md) | When checking links, reference markers, and wording that points to parts of a document |
-| [composition.md](epistemic-structure/architecture/plain-prose-rules/composition.md) | When checking the structure of the text, summaries and quotations, and the separation of fact and opinion |
-| [document-temporality.md](epistemic-structure/architecture/plain-prose-rules/document-temporality.md) | When checking the point in time a whole document describes and where reasons and narrative belong |
+| [polishing-principles.md](epistemic-structure/specification/plain-prose-rules/polishing-principles.md) | Every polishing pass. Reviewers assigned to other rule documents read it too |
+| [vocabulary.md](epistemic-structure/specification/plain-prose-rules/vocabulary.md) | When choosing terms, loanwords, words, and abbreviations |
+| [sentence.md](epistemic-structure/specification/plain-prose-rules/sentence.md) | When checking register, the construction of a single sentence, and date and time notation |
+| [format.md](epistemic-structure/specification/plain-prose-rules/format.md) | When checking emphasis formatting, symbols, and punctuation |
+| [bullets-and-prose.md](epistemic-structure/specification/plain-prose-rules/bullets-and-prose.md) | When deciding between bullet points and running prose |
+| [reference.md](epistemic-structure/specification/plain-prose-rules/reference.md) | When checking links, reference markers, and wording that points to parts of a document |
+| [composition.md](epistemic-structure/specification/plain-prose-rules/composition.md) | When checking the structure of the text, summaries and quotations, and the separation of fact and opinion |
+| [document-temporality.md](epistemic-structure/specification/plain-prose-rules/document-temporality.md) | When checking the point in time a whole document describes and where reasons and narrative belong |
 
 When the reason for a rule is needed, find the rationale documents through the document list in [epistemic-structure/strategy/INDEX.md](epistemic-structure/strategy/INDEX.md).
 
@@ -47,14 +47,14 @@ The target of polishing is the text in that repository; this repository is read 
 
 ## Structure
 
-This repository inherits the [epistemic workspace scaffold](https://github.com/arngard/epistemic-workspace-scaffold) as `upstream`. What each area holds is set by [epistemic-structure/architecture/category-placement.md](epistemic-structure/architecture/category-placement.md).
+This repository inherits the [epistemic workspace scaffold](https://github.com/arngard/epistemic-workspace-scaffold) as `upstream`. What each area holds is set by [epistemic-structure/specification/category-placement.md](epistemic-structure/specification/category-placement.md).
 
 | Area | Holds |
 |------|-------|
 | `epistemic-structure/ontology/` | Definitions of writing genres and writing concepts |
 | `epistemic-structure/knowledge/` | External facts, reviews of external writing guidelines |
 | `epistemic-structure/strategy/` | Rationale for the rules, rejected alternatives, retrospectives |
-| `epistemic-structure/architecture/` | The formal rules for each genre |
+| `epistemic-structure/specification/` | The formal rules for each genre |
 | `implementation/` | Means of applying the rules to text (rule explanations, polishing tools, polishing workflows, the polishing skill source) |
 
 The single entry point for operating guidelines is [AGENTS.md](AGENTS.md).

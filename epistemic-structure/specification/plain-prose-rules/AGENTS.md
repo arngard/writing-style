@@ -1,7 +1,7 @@
 ---
 date created: 2026-11-03
 date modified: 2026-11-24
-tags: [architecture]
+tags: [specification]
 ---
 
 # 평서문 기록 규약 규칙 문서 디스크립터

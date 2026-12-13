@@ -7,7 +7,7 @@ description: 서식과 기호 규칙 문서의 예시. 부호 자체를 가리�
 
 # 서식과 기호 규칙의 설명
 
-평서문 기록 규약의 서식과 기호 규칙 문서 [format.md](../../../epistemic-structure/architecture/plain-prose-rules/format.md)의 규칙을 실제 문장에 적용한 예시다. 절마다 `규칙:` 줄이 그 예시가 보이는 규칙의 이름을 적는다.
+평서문 기록 규약의 서식과 기호 규칙 문서 [format.md](../../../epistemic-structure/specification/plain-prose-rules/format.md)의 규칙을 실제 문장에 적용한 예시다. 절마다 `규칙:` 줄이 그 예시가 보이는 규칙의 이름을 적는다.
 
 예시는 규정을 보이기 위해 만든 문장이며, 이 문서도 규정을 따르므로 비ASCII 부호는 이름과 코드포인트로 적는다.
 

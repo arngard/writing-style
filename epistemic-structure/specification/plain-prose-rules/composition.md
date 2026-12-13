@@ -1,7 +1,7 @@
 ---
 date created: 2026-11-03
 date modified: 2026-11-23
-tags: [architecture, 평서문, 규약, 구성]
+tags: [specification, 평서문, 규약, 구성]
 description: 평서문 기록 규약의 구성 규칙 문서. 결론 앞 요약과 본문 보존, 겹침과 정보 없는 문장, 소개 문장의 단순화, 명세의 범위, 위험의 자리, 산출물과 질문의 위치, 요약과 전재의 정보 보존, 사실과 의견 구분
 ---
 

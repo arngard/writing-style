@@ -50,5 +50,5 @@ urgency: 중
 
 ## 참고
 
-- see: [plain-prose-rules.md](../architecture/plain-prose-rules.md) "참조는 본문 링크를 우선하고 따로 둘 때 기대는 방식을 표지한다"
+- see: [plain-prose-rules.md](../specification/plain-prose-rules.md) "참조는 본문 링크를 우선하고 따로 둘 때 기대는 방식을 표지한다"
 - ref: [citation-and-cross-reference-conventions.md](../knowledge/citation-and-cross-reference-conventions.md)
