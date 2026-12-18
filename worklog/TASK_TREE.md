@@ -48,8 +48,5 @@ description: 작업의 계층 구조와 다음 작업 포인터
 - [ ] 윤문 도구 개편으로 생긴 분량 경고 3건과 절 참조 경고를 판정한다
   - 설명: 개편 머지 시점(2026-11-23) 형식 감사가 새로 낸 경고다. 분량 경고는 `plain-prose-rules/reference.md`(공백 제외 5,435자), `plain-prose-rules/vocabulary.md`(4,245자), `README.en.md`(4,415자)이며, 여러 관심사가 섞였으면 나누고 한 관심사로 응집되면 수용 근거를 적는다. 절 참조 경고는 `vocabulary.md`가 설명 문서의 절 `'따로, 다른'의 뜻으로 "별"을 홀로 쓰지 않는다`를 가리키는 링크다. 대상 제목은 있고, 상류 형식 감사가 절 이름을 첫 큰따옴표에서 끊어 읽는 오탐이다. 상류 도구를 고칠지, 이 레포에서 수용할지 정한다.
 
-- [x] 범주 순서 경고 4건을 링크의 뜻에 따라 고친다
-  - 설명: 상류 스캐폴드의 새 범주 링크 규칙(범주를 건너는 근거 링크는 추상적 존재 순서에서 뒤의 것이 앞의 것을 가리킨다)을 흡수하기 전에, 상류 형식 감사가 이 레포에 내는 category-order 경고 4건을 미리 고친다. 대상은 strategy 문서 넷이 specification을 가리키는 `ref:`다. 규범 파일 갱신과 새 폴더 신설 같은 흡수 자체는 하지 않는다.
-
 - [ ] 범주 순서 규칙에 비춰 범주 재배치 후보를 정한다
   - 설명: 범주 순서 경고를 고치며 드러난 후보다. 링크만 `see:`로 고쳤고 문서는 옮기지 않았다. (1) [category-placement.md](../epistemic-structure/specification/category-placement.md)는 specification에 있지만 내용이 이 워크스페이스의 문서 배치와 수명 규칙이고, [epistemic-structure/AGENTS.md](../epistemic-structure/AGENTS.md)가 범주 판별의 보탬(규범)으로 등재한다. 규범 자리로 옮기면 strategy 문서가 그 규칙("회고 문서는 결과를 규정에 반영하면 지운다")에 기대는 링크는 방향을 받지 않는다. (2) [2026-11-24 윤문 속도 개선 설계.md](../epistemic-structure/strategy/2026-11-24%20윤문%20속도%20개선%20설계.md)는 implementation의 윤문 절차를 설계하며 명세 규칙 `independent-naturalness-review`를 지킬 조건으로 삼는다. 이 기댐은 실제라 `see:`로 둔 판정이 갈릴 수 있다. 구현 설계의 근거 문서를 둘 자리를 정하거나 상류 규칙이 이런 기댐을 담게 하는 쪽을 함께 본다.
