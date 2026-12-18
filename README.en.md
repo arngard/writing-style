@@ -54,7 +54,7 @@ This repository inherits the [epistemic workspace scaffold](https://github.com/a
 | `epistemic-structure/ontology/` | Definitions of writing genres and writing concepts |
 | `epistemic-structure/knowledge/` | External facts, reviews of external writing guidelines |
 | `epistemic-structure/strategy/` | Rationale for the rules, rejected alternatives, retrospectives |
-| `epistemic-structure/specification/` | The formal rules for each genre |
+| `epistemic-structure/specification/` | The formal rules for each genre, and micro-level design decisions of the polishing workflow and tools |
 | `implementation/` | Means of applying the rules to text (rule explanations, polishing tools, polishing workflows, the polishing skill source) |
 
 The single entry point for operating guidelines is [AGENTS.md](AGENTS.md).
