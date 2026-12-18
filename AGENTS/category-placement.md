@@ -41,4 +41,4 @@ description: 글쓰기 지식을 네 범주와 구현 영역 중 어디에 두�
 
 ## 외부 독자를 위한 문서는 진입점에서 닿게 둔다
 
-다른 레포의 윤문 에이전트는 [README.md](../README.md)에서 들어온다. 새 규약이나 규칙 문서를 추가하면 README의 읽는 순서와 [specification/INDEX.md](../epistemic-structure/specification/INDEX.md)의 문서 목록에서 닿는지 확인한다. 배치 원칙의 일반론은 [audience-aware-document-placement.md](../epistemic-structure/specification/audience-aware-document-placement.md)다.
+다른 레포의 윤문 에이전트는 [README.md](../README.md)에서 들어온다. 새 규약이나 규칙 문서를 추가하면 README의 읽는 순서와 [specification/INDEX.md](../epistemic-structure/specification/INDEX.md)의 문서 목록에서 닿는지 확인한다. 배치 원칙의 일반론은 [audience-aware-document-placement.md](audience-aware-document-placement.md)다.

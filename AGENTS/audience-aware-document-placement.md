@@ -1,7 +1,7 @@
 ---
 date created: 2026-05-10
-date modified: 2026-11-06
-tags: [specification, 글쓰기, 배치, 독자]
+date modified: 2026-12-19
+tags: [규칙, 글쓰기, 배치, 독자]
 description: 문서를 둘 자리를 독자와 독자가 들어오는 시점으로 정하는 배치 원칙, 함정, 점검 신호
 ---
 
@@ -36,4 +36,4 @@ description: 문서를 둘 자리를 독자와 독자가 들어오는 시점으�
 
 ## 관련
 
-- see: [ingest-workflow.md](../../AGENTS/epistemic-rules/ingest-workflow.md) - 새 정보가 들어올 때 어느 범주, 어느 자리에 두는지 결정하는 절차.
+- see: [ingest-workflow.md](epistemic-rules/ingest-workflow.md) - 새 정보가 들어올 때 어느 범주, 어느 자리에 두는지 결정하는 절차.

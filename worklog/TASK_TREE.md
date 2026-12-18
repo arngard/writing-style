@@ -26,7 +26,7 @@ description: 작업의 계층 구조와 다음 작업 포인터
 
 - [/] 2026-10-24 의미 감사 발견 사항 처리
   - [ ] 감사가 확실하지 않음으로 남긴 판단을 사용자와 정한다
-    - 설명: [audience-aware-document-placement.md](../epistemic-structure/specification/audience-aware-document-placement.md)의 주 위치(상류 격상, 또는 인스턴스 유지 시 워크스페이스 운영 규범이라 `AGENTS/` 옆 낱개 문서).
+    - 설명: [audience-aware-document-placement.md](../AGENTS/audience-aware-document-placement.md)는 워크스페이스 운영 규범이라 2026-12-19에 인스턴스 규범 자리(루트 `AGENTS/` 옆 낱개 문서)로 옮겼다. 남은 판단은 상류 규범으로 격상할지다.
 
 - [/] 2026-10-28 흡수 의미 정합 검토 발견 사항 처리
   - [ ] 정식 규약에 없는 상류 약식 규칙 조항을 들일지 정한다
