@@ -1,12 +1,12 @@
 ---
 date created: 2026-11-23
-date modified: 2026-11-24
+date modified: 2026-12-19
 tags: [implementation, 윤문, 절차]
 description: 글을 평서문 기록 규약에 맞게 고치는 윤문 절차. 갈래 결정, 원본 보관, 기계 수정, 검토 묶음별 의미 수정, 보존 검사, 뜻과 자연스러움 검토, 고친 자리의 재검토, 글 일부의 범위 윤문
 ---
 
 # 윤문 절차
- 검토 묶음, 동시 실행, 재검토 상한, 범위 윤문을 이렇게 정한 근거는 [2026-11-24 윤문 속도 개선 설계.md](../../../epistemic-structure/strategy/2026-11-24%20윤문%20속도%20개선%20설계.md)에 있다.
+ 검토 묶음, 동시 실행, 재검토 상한, 범위 윤문을 이렇게 정한 근거는 [2026-11-24 윤문 속도 개선 설계.md](../../../epistemic-structure/specification/2026-11-24%20윤문%20속도%20개선%20설계.md)에 있다.
 글을 이 레포의 정식 규약에 맞게 고치는 절차다. 아래 `<도구>`는 이 레포의 `implementation/polishing/tools/` 절대 경로이고, 규칙 문서는 [plain-prose-rules/](../../../epistemic-structure/specification/plain-prose-rules/)에 있다.
 
 ## 순서
