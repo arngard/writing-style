@@ -1,6 +1,6 @@
 ---
 date created: 2026-04-18
-date modified: 2026-11-23
+date modified: 2026-12-19
 tags: [소개]
 description: 사용자의 모든 글쓰기에 대한 정식 규약 워크스페이스의 소개, 윤문의 정의와 윤문 절차, 갈래별 규약 파일, 규칙 문서를 읽는 때, 영역 구성
 ---
@@ -47,7 +47,7 @@ description: 사용자의 모든 글쓰기에 대한 정식 규약 워크스페�
 
 ## 구성
 
-에피스테믹 워크스페이스 스캐폴드([arngard/epistemic-workspace-scaffold](https://github.com/arngard/epistemic-workspace-scaffold))를 `upstream`으로 상속한다. 영역별로 담는 것은 [epistemic-structure/specification/category-placement.md](epistemic-structure/specification/category-placement.md)가 정한다.
+에피스테믹 워크스페이스 스캐폴드([arngard/epistemic-workspace-scaffold](https://github.com/arngard/epistemic-workspace-scaffold))를 `upstream`으로 상속한다. 영역별로 담는 것은 [AGENTS/category-placement.md](AGENTS/category-placement.md)가 정한다.
 
 | 영역 | 담는 것 |
 |------|---------|

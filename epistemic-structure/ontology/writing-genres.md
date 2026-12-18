@@ -1,6 +1,6 @@
 ---
 date created: 2026-10-21
-date modified: 2026-11-06
+date modified: 2026-12-19
 tags: [ontology, 갈래, 글쓰기]
 description: 이 레포가 규약을 나눠 세우는 글 갈래 넷의 정의와 경계
 ---
@@ -24,5 +24,5 @@ description: 이 레포가 규약을 나눠 세우는 글 갈래 넷의 정의�
 
 ## 관련
 
-- see: [specification/category-placement.md](../specification/category-placement.md) - 갈래별 규약의 자리
+- see: [AGENTS/category-placement.md](../../AGENTS/category-placement.md) - 갈래별 규약의 자리
 - see: [formal-and-short-rules.md](formal-and-short-rules.md) - 정식 규약과 약식 규칙

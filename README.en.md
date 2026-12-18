@@ -1,6 +1,6 @@
 ---
 date created: 2026-04-18
-date modified: 2026-11-23
+date modified: 2026-12-19
 tags: [소개]
 description: Introduction to the formal-rules workspace for all of the user's writing. Polishing definition and workflow, rule files by genre, when to read each rule document, folder layout
 ---
@@ -47,7 +47,7 @@ The target of polishing is the text in that repository; this repository is read 
 
 ## Structure
 
-This repository inherits the [epistemic workspace scaffold](https://github.com/arngard/epistemic-workspace-scaffold) as `upstream`. What each area holds is set by [epistemic-structure/specification/category-placement.md](epistemic-structure/specification/category-placement.md).
+This repository inherits the [epistemic workspace scaffold](https://github.com/arngard/epistemic-workspace-scaffold) as `upstream`. What each area holds is set by [AGENTS/category-placement.md](AGENTS/category-placement.md).
 
 | Area | Holds |
 |------|-------|
