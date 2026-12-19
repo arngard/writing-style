@@ -69,7 +69,8 @@ IMPORT_LINE_RE = re.compile(r"^@(?!\[)(\S+)$")
 SKELETON_DIRS = {
     ".", "AGENTS", "AGENTS/epistemic-rules/tools", "epistemic-structure",
     "epistemic-structure/ontology", "epistemic-structure/knowledge",
-    "epistemic-structure/strategy", "epistemic-structure/specification",
+    "epistemic-structure/direction", "epistemic-structure/strategy",
+    "epistemic-structure/specification",
     WORKLOG_DIR, REFERENCE_DIR, IMPLEMENTATION_DIR,
 }
 
@@ -78,7 +79,7 @@ SKELETON_DIRS = {
 # 고치지 않는다(묶음 동일성 검사, 항목 30). 다른 값이 필요하면 경고를
 # 의식적으로 수용하거나 상류에 변경을 제안한다.
 # 공백 제외 문자 수. "한글 기준" 근사.
-SIZE_LIMIT_NODE = 3000        # 지식/전략 노드 등 일반 현재적 문서
+SIZE_LIMIT_NODE = 5000        # 지식/전략 노드 등 일반 현재적 문서
 SIZE_LIMIT_TEMPORAL = 10000   # 히스토리 문서(날짜 프리픽스)는 누적이 본질
 # 진입층(루트 AGENTS.md)과 폴더 디스크립터(AGENTS.md)는 구조적으로 길어진다 -
 # 진입층은 요지 가져오기/정체성/고유 규범과 덮어쓰기 목록을 한 파일에 담고,
@@ -90,7 +91,7 @@ FOLDER_MD_LIMIT = 25          # 폴더 직속 md 파일 수 - 초과 시 분화 
 TEMPORAL_MIX_REPEAT = 5       # 현재적 문서 내 날짜 패턴 반복 임계
 # 정규식 스캔 대상 파일 읽기 상한(문자 수). DOTALL 정규식이 초대형 입력에서
 # 과도한 백트래킹/메모리를 쓰지 않도록 상한을 둔다. 규약 문서는 이 값을 한참
-# 밑돌며(분량 임계 3000자), 초과분은 어차피 분량 위반이라 잘려도 무해하다.
+# 밑돌며(분량 임계 5000자), 초과분은 어차피 분량 위반이라 잘려도 무해하다.
 MAX_READ_CHARS = 1_000_000
 
 FRONT_MATTER_RE = re.compile(r"\A---\s*\n(.*?)\n---\s*\n", re.DOTALL)
@@ -124,9 +125,11 @@ def field_key_pattern(field: str) -> str:
 # front matter 날짜 필드 값 형식 (yyyy-MM-dd). 필드 존재만 보면 잘못된 값이
 # 통과하므로 값도 검사한다.
 DATE_VALUE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
-# 전략 문서(epistemic-structure/strategy 4범주 직속)의 추가 필수 속성 (ref: strategy/AGENTS/epistemic-rules.md
-# "Front matter 속성"). 하위 폴더 문서와 디스크립터에는 강제하지 않는다.
+# 지향 범주(목적, 원칙, 추구)와 전략 범주(대응안: 진단과 방안).
+DIRECTION_DIR = "epistemic-structure/direction"
 STRATEGY_DIR = "epistemic-structure/strategy"
+# 전략 문서(strategy/ 직속)의 추가 필수 속성 (ref: strategy/AGENTS/epistemic-rules.md
+# "Front matter 속성"). 하위 폴더 문서와 디스크립터에는 강제하지 않고, 지향 문서에는 두지 않는다.
 STRATEGY_FIELDS = ("importance", "urgency")
 # 날짜 프리픽스: 파일명이 yyyy-MM-dd로 시작하면 히스토리 문서.
 # 시각 확장(yyyy-MM-ddTHH-mm)도 인정한다 (ref: document-temporality.md).

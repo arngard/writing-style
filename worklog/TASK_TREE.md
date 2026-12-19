@@ -1,6 +1,6 @@
 ---
 date created: 2026-04-18
-date modified: 2026-12-19
+date modified: 2026-12-20
 tags: [worklog]
 description: 작업의 계층 구조와 다음 작업 포인터
 ---
@@ -44,7 +44,3 @@ description: 작업의 계층 구조와 다음 작업 포인터
 
 - [ ] macOS와 Python 3.9에서 윤문 도구 시험을 돌려 확인한다
   - 설명: 2026-11-24 윤문 속도 개선(검토 묶음, `--lines` 범위 옵션)은 Windows의 Python 3.15에서만 시험을 돌렸고, Python 3.9는 구문 검사만 했다. macOS 머신에서 `python3 -B -m unittest discover -s implementation/polishing/tools/tests -v`를, 가능하면 Python 3.9로 돌린다.
-
-
-- [ ] 다음 상류 흡수 뒤 분량 경고 해소와 명세 덮어쓰기 삭제를 확인한다
-  - 설명: 상류가 분량 상한을 5,000자로 올리고 미시 설계 결정과 명세 초안의 자리를 정했다. 2026-12-19에 분량 경고 판정 노드를 흡수 전인데 새 상한 전제로 닫았다. 흡수 뒤 자체 감사의 size 경고가 모두 사라졌는지 보고, [specification/AGENTS.md](../epistemic-structure/specification/AGENTS.md)와 [epistemic-structure/AGENTS.md](../epistemic-structure/AGENTS.md)의 덮어쓰기 가운데 상류 사본과 같아진 항목을 지운다.

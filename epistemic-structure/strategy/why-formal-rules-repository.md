@@ -1,13 +1,13 @@
 ---
 date created: 2026-05-19
-date modified: 2026-12-19
+date modified: 2026-12-20
 tags: [strategy]
-description: 이 레포의 목적과 포함, 미포함 범위를 정한 프로젝트 수준 결정
+description: 모든 글쓰기의 정식 규약을 이 레포에 따로 두고 그 포함, 미포함 범위와 약식 규칙과의 관계를 정한 프로젝트 수준 결정
 importance: 상
 urgency: 중
 ---
 
-# 프로젝트 수준 결정 - 모든 글쓰기의 정식 규약
+# 모든 글쓰기의 정식 규약을 이 레포에 따로 둔다
 
 ## 상황
 
@@ -22,7 +22,7 @@ importance 상: 이 레포의 규약은 사용자의 다른 모든 글쓰기와 
 
 ## 대응
 
-이 레포의 목적은 사용자의 모든 글쓰기에 대해 정식 규약을 연구, 회고, 규정하는 것이다. 사람과 AI가 사용자의 글을 사용자답게 쓰고 다듬게 한다.
+이 레포가 추구하는 목적은 [direction/project-overview.md](../direction/project-overview.md)에 있다. 그 목적을 위해 정식 규약을 약식 규칙과 따로 이 레포에 두고, 범위와 관계를 아래처럼 정한다.
 
 ### 포함 범위
 
@@ -46,4 +46,5 @@ importance 상: 이 레포의 규약은 사용자의 다른 모든 글쓰기와 
 
 ## 참고
 
+- ref: [direction/project-overview.md](../direction/project-overview.md) - 이 결정이 기준점으로 삼는 목적
 - ref: [why-preserve-over-compress.md](why-preserve-over-compress.md) - 압축보다 보존을 우선하는 근거
