@@ -13,7 +13,7 @@ class RuleDocTest(unittest.TestCase):
         self.fx = Fixture()
         self.addCleanup(self.fx.cleanup)
 
-    def test_sections_names_patterns_links(self):
+    def test_sections_names_patterns(self):
         p = self.fx.rules("vocabulary", RULE_DOC_VOCAB)
         doc = core.parse_rule_doc(p)
         self.assertTrue(doc.named)
@@ -21,16 +21,13 @@ class RuleDocTest(unittest.TestCase):
         first, second = doc.sections
         self.assertEqual(first.title, "예시 낱말을 쓰지 않는다")
         self.assertEqual([x.source for x in first.patterns], ["가나다"])
-        self.assertEqual(first.explanation_links[0].section_title, "예시 낱말")
-        self.assertTrue(first.explanation_links[0].target.endswith("explanations/vocabulary.md"))
         # 들여쓴 코드도 패턴이고, 같은 절 안 펜스 속 제목은 절이 아니다.
         self.assertIn("라마바", [x.source for x in second.patterns])
         self.assertEqual(len(doc.sections), 2)
 
-    def test_mechanical_link(self):
+    def test_mechanical_rule_section(self):
         doc = core.parse_rule_doc(self.fx.rules("reference", RULE_DOC_REFERENCE))
         self.assertEqual(doc.sections[0].name, "marker-form")
-        self.assertTrue(doc.sections[0].mechanical_links[0].target.endswith("marker-form.json"))
 
     def test_old_form_doc_has_no_names(self):
         doc = core.parse_rule_doc(self.fx.rules("sentence", "# 문장\n\n## 옛 절\n\n본문.\n"))
@@ -71,27 +68,37 @@ class ExplanationDocTest(unittest.TestCase):
         self.assertEqual(secs["규칙 없는 절"], [])
         self.assertEqual(secs["둘 걸친 절"], ["one-a", "one-b"])
 
-    def test_section_title_with_inner_quotes(self):
+    def test_rule_title_with_inner_quotes(self):
         fx = Fixture()
         self.addCleanup(fx.cleanup)
-        text = ('## "짚다"는 쓰지 않는다 `jipda`\n\n본문\n\n### 설명\n\n'
-                '- [v.md](../v.md) ""짚다"는 사람을 여격으로 받지 않는다"\n'
-                '- [w.md](w.md)\n')
+        text = '## "짚다"는 쓰지 않는다 `jipda`\n\n본문\n'
         doc = core.parse_rule_doc(fx.rules("vocabulary", text))
-        links = doc.sections[0].explanation_links
-        self.assertEqual(links[0].section_title, '"짚다"는 사람을 여격으로 받지 않는다')
-        self.assertIsNone(links[1].section_title)
         self.assertEqual(doc.sections[0].title, '"짚다"는 쓰지 않는다')
+        self.assertEqual(doc.sections[0].name, "jipda")
+
+    def test_explanation_index_by_rule_line(self):
+        fx = Fixture()
+        self.addCleanup(fx.cleanup)
+        fx.write(core.EXPLANATIONS_DIR_REL + "/vocabulary.md", EXPLANATION_VOCAB)
+        fx.write(core.EXPLANATIONS_DIR_REL + "/reference.md",
+                 "# 설명\n\n## 둘 걸친 절\n\n규칙: `sample-word`, `other-rule`\n")
+        fx.write(core.EXPLANATIONS_DIR_REL + "/AGENTS.md", "# 디스크립터\n\n## 절\n\n규칙: `x`\n")
+        index = core.explanation_index(fx.root)
+        self.assertEqual([(p.name, s.title) for p, s in index["sample-word"]],
+                         [("reference.md", "둘 걸친 절"), ("vocabulary.md", "예시 낱말")])
+        self.assertEqual([p.name for p, _s in index["other-rule"]], ["reference.md"])
+        self.assertNotIn("x", index)
+        self.assertEqual(core.explanation_index(fx.root / "없음"), {})
 
     def test_rule_without_body_and_extra_subsections(self):
         fx = Fixture()
         self.addCleanup(fx.cleanup)
-        text = ("# 문서\n\n머리말 요지.\n\n## 본문 없는 규칙 `no-body`\n\n### 설명\n\n"
-                "- [v.md](v.md) \"절\"\n\n## 하위 절 규칙 `with-sub`\n\n본문\n\n### 판정\n\n"
-                "`(x)` 와 [자리](x)\n\n### 설명\n\n- [v.md](v.md) \"다른 절\"\n")
+        text = ("# 문서\n\n머리말 요지.\n\n## 본문 없는 규칙 `no-body`\n\n"
+                "## 하위 절 규칙 `with-sub`\n\n본문\n\n### 판정\n\n"
+                "`(x)` 와 [자리](x)\n")
         doc = core.parse_rule_doc(fx.rules("format", text))
         self.assertEqual([s.name for s in doc.sections], ["no-body", "with-sub"])
-        self.assertEqual(doc.sections[1].explanation_links[0].section_title, "다른 절")
+        self.assertIn("### 판정", doc.text[doc.sections[1].start:doc.sections[1].end])
         self.assertIn("머리말 요지", doc.body())
 
 

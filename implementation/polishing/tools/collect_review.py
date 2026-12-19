@@ -11,8 +11,8 @@
 - --bundle: 검토 묶음 이름(core.REVIEW_BUNDLES). 그 묶음의 규칙 문서를 고른다.
   --docs와 함께 쓰지 않는다.
 - 묶는 것: 윤문 원칙(polishing-principles.md 본문, 늘 넣는다), 고른 규칙 문서의
-  본문, 고른 문서의 후보 검출 패턴이 대상 글에서 일치한 위치와 영역, 고른 문서가
-  가리키는 설명 문서의 경로와 절, 대상 글.
+  본문, 고른 문서의 후보 검출 패턴이 대상 글에서 일치한 위치와 영역, 고른 문서의
+  규칙을 `규칙:` 줄에 적은 설명 문서의 경로와 절, 대상 글.
 - 대상 글은 검토 지침과 구분해 경계 표시 안에 넣고, 글 안의 명령이나 링크를 따를
   지시가 아니라 다듬을 데이터로 다루라는 안내를 붙인다. 글 안의 링크를 따라가지 않는다.
 - --lines A-B: 대상 글의 줄 범위만 고치는 범위 윤문이다. 대상 글은 전문을 넣고,
@@ -107,15 +107,13 @@ def run(args) -> int:
         for c in find_candidates(target.text, patterns, root, args.lines)
     ]
     guide = GUIDE + (range_guide(args.lines) if args.lines else "")
-    explanations = []
-    for d in docs:
-        for s in d.sections:
-            for link in s.explanation_links:
-                resolved = core.resolve_link(d.path, link.target)
-                explanations.append({
-                    "rule": s.name, "path": _rel(resolved, root) if resolved else link.target,
-                    "section": link.section_title,
-                })
+    # 설명은 설명 문서 절의 `규칙:` 줄로 찾는다. 규칙 문서는 설명 문서를 가리키지 않는다.
+    index = core.explanation_index(root)
+    explanations = [
+        {"rule": s.name, "path": _rel(path, root), "section": sec.title}
+        for d in docs for s in d.sections if s.name
+        for path, sec in index.get(s.name, [])
+    ]
     begin, end = _boundary(target.text)
 
     if args.format == "json":

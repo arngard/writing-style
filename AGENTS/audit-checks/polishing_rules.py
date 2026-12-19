@@ -9,12 +9,11 @@
    이름 붙은 절이 하나라도 있는 문서에서, 이름 없는 `##` 절(누락)과 케밥 케이스가 아닌
    이름을 위반으로 낸다. 같은 이름이 둘 이상이면(중복) 위반이다.
 2. 후보 검출 패턴: 컴파일되지 않는 정규식과 정규식 없는 `### 후보 검출 패턴`은 위반이다.
-3. 기계 규칙: 규칙의 `### 기계 규칙` 링크 대상이 없거나, 읽지 못하거나, `rule` 값이
-   규칙 이름과 다르면 위반이다. 기계 규칙 폴더의 JSON은 읽지 못하면 위반이고, 그
-   `rule` 값의 규칙이 없거나 그 규칙이 이 파일로 링크하지 않으면 미결 발견이다.
-4. 설명: 규칙의 `### 설명` 링크 대상 문서가 없거나, 지정한 절이 없거나, 그 절의
-   `규칙:` 줄이 규칙 이름과 다르면 위반이다. 설명 문서 절의 `규칙:` 값의 규칙이 없으면
-   미결 발견이고, 규칙은 있는데 그 규칙의 설명 링크가 이 절을 가리키지 않으면 위반이다.
+3. 기계 규칙: 기계 규칙 폴더의 JSON은 읽지 못하면 위반이고, 그 `rule` 값의 규칙이
+   규칙 문서에 없으면 미결 발견이다.
+4. 설명: 설명 문서 절의 `규칙:` 값의 규칙이 규칙 문서에 없으면 미결 발견이다.
+   규칙 문서는 기계 규칙과 설명 문서를 가리키지 않는다. 기계 규칙의 `rule` 값과 설명
+   문서의 `규칙:` 줄이 규칙 이름으로 규칙을 가리키는 쪽이다.
 5. 링크: implementation/polishing/ 안 Markdown 문서의 산문 영역 링크(코드와 인용 안은
    제외) 대상이 없으면 위반이다. 다만 대상이 규칙 문서 폴더나 설명 문서 폴더 안이면
    미결 발견이다.
@@ -107,81 +106,30 @@ def check(root, core):
                 add("violation", drel, f"{pat.line}행 `{name}`의 정규식이 컴파일되지 않는다: {pat.error}")
 
     # 3. 기계 규칙
-    mech_linked = {}  # 해석한 경로 -> 규칙 이름들
-    loaded = {}
-    for name, (d, s) in rules.items():
-        drel = _rel(root, d.path)
-        for link in s.mechanical_links:
-            target = core.resolve_link(d.path, link.target)
-            if target is None or not target.is_file():
-                add("violation", drel, f"{link.line}행 `{name}`의 기계 규칙 링크 대상이 없다: {link.target}")
-                continue
-            mech_linked.setdefault(target, set()).add(name)
-            try:
-                rule = loaded.get(target) or core.load_mechanical(target)
-                loaded[target] = rule
-            except core.ToolError as e:
-                add("violation", _rel(root, target), str(e))
-                continue
-            if rule.rule != name:
-                add("violation", drel, f"{link.line}행 `{name}`의 기계 규칙 파일 rule 값이 `{rule.rule}`이다")
     if mech_dir.is_dir():
         for p in sorted(mech_dir.glob("*.json")):
             prel = _rel(root, p)
             try:
-                rule = loaded.get(p.resolve()) or core.load_mechanical(p)
+                rule = core.load_mechanical(p)
             except core.ToolError as e:
                 add("violation", prel, str(e))
                 continue
             if rule.rule not in rules:
                 add(pending, prel, f"rule 값 `{rule.rule}`의 규칙 절이 규칙 문서에 없다{pending_note}")
-            elif rule.rule not in mech_linked.get(p.resolve(), set()):
-                add(pending, prel, f"규칙 `{rule.rule}`의 기계 규칙 절이 이 파일로 링크하지 않는다{pending_note}")
 
     # 4. 설명
-    expl_cache = {}
-
-    def expl_sections(path):
-        if path not in expl_cache:
-            try:
-                expl_cache[path] = core.parse_explanation_doc(path)
-            except core.ToolError as e:
-                add("violation", _rel(root, path), f"설명 문서를 읽지 못했다: {e}")
-                expl_cache[path] = []
-        return expl_cache[path]
-
-    expl_linked = set()  # (경로, 절 제목, 규칙 이름)
-    for name, (d, s) in rules.items():
-        drel = _rel(root, d.path)
-        for link in s.explanation_links:
-            target = core.resolve_link(d.path, link.target)
-            if target is None or not target.is_file():
-                add("violation", drel, f"{link.line}행 `{name}`의 설명 링크 대상이 없다: {link.target}")
-                continue
-            if not link.section_title:
-                add("violation", drel, f"{link.line}행 `{name}`의 설명 링크 뒤에 큰따옴표 절 제목이 없다")
-                continue
-            expl_linked.add((target, link.section_title, name))
-            matches = [e for e in expl_sections(target) if e.title == link.section_title]
-            if not matches:
-                add("violation", drel, f"{link.line}행 `{name}`의 설명 절 \"{link.section_title}\"이"
-                    f" {_rel(root, target)}에 없다")
-            elif not any(name in e.rules for e in matches):
-                add("violation", drel, f"{link.line}행 `{name}`의 설명 절 \"{link.section_title}\"의"
-                    f" 규칙 줄이 `{name}`이 아니다")
-    if expl_dir.is_dir():
-        for p in sorted(expl_dir.glob("*.md")):
-            if p.name in core.NON_RULE_FILES or core.INDEX_PAGE_RE.match(p.name):
-                continue
-            prel = _rel(root, p)
-            for e in expl_sections(p.resolve()):
-                for rule_name in e.rules:
-                    if rule_name not in rules:
-                        add(pending, prel, f"{e.line}행 절 \"{e.title}\"의 규칙 `{rule_name}`이"
-                            f" 규칙 문서에 없다{pending_note}")
-                    elif (p.resolve(), e.title, rule_name) not in expl_linked:
-                        add("violation", prel, f"{e.line}행 절 \"{e.title}\"을 규칙 `{rule_name}`의"
-                            " 설명 링크가 가리키지 않는다")
+    for p in core.explanation_doc_paths(root):
+        prel = _rel(root, p)
+        try:
+            sections = core.parse_explanation_doc(p)
+        except core.ToolError as e:
+            add("violation", prel, f"설명 문서를 읽지 못했다: {e}")
+            continue
+        for e in sections:
+            for rule_name in e.rules:
+                if rule_name not in rules:
+                    add(pending, prel, f"{e.line}행 절 \"{e.title}\"의 규칙 `{rule_name}`이"
+                        f" 규칙 문서에 없다{pending_note}")
 
     # 5. implementation/polishing/ 안 문서의 링크
     if polishing_dir.is_dir():
