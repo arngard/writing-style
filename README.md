@@ -1,6 +1,6 @@
 ---
 date created: 2026-04-18
-date modified: 2026-12-19
+date modified: 2026-12-20
 tags: [소개]
 description: 사용자의 모든 글쓰기에 대한 정식 규약 워크스페이스의 소개, 윤문의 정의와 윤문 절차, 갈래별 규약 파일, 규칙 문서를 읽는 때, 영역 구성
 ---
@@ -52,7 +52,8 @@ description: 사용자의 모든 글쓰기에 대한 정식 규약 워크스페�
 | 영역 | 담는 것 |
 |------|---------|
 | `epistemic-structure/ontology/` | 글 갈래와 글쓰기 개념의 정의 |
-| `epistemic-structure/knowledge/` | 외부 사실, 외부 지침의 검토 |
+| `epistemic-structure/knowledge/` | 조사와 관찰로 확인한 사실, 외부 지침의 검토 |
+| `epistemic-structure/direction/` | 이 레포가 추구하는 목적 |
 | `epistemic-structure/strategy/` | 규약의 근거, 기각한 대안, 회고 |
 | `epistemic-structure/specification/` | 갈래별 정식 규약 본체, 윤문 절차와 도구의 미시 설계 결정 |
 | `implementation/` | 규약을 글에 적용하는 수단(규칙의 설명, 윤문 도구, 윤문 절차, 윤문 스킬 원본) |

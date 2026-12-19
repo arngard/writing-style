@@ -23,4 +23,4 @@ description: 정식 규약과 약식 규칙의 정의, 약식 규칙의 자리, 
 
 ## 관계
 
-약식 규칙의 본문 SSOT(single source of truth)는 각자의 자리에 있고, 이 레포는 그 규칙들의 근거와 전체 규정을 담는다. 두 쪽은 의도적으로 내용이 겹친다. 동기화의 방향과 시점은 [strategy/project-overview.md](../strategy/project-overview.md)가 다룬다.
+약식 규칙의 본문 SSOT(single source of truth)는 각자의 자리에 있고, 이 레포는 그 규칙들의 근거와 전체 규정을 담는다. 두 쪽은 의도적으로 내용이 겹친다. 동기화의 방향과 시점은 [strategy/why-formal-rules-repository.md](../strategy/why-formal-rules-repository.md)가 다룬다.
