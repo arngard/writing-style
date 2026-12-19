@@ -58,9 +58,8 @@ RULE_DOC_NAMES = (
 )
 # 모든 검토자가 함께 읽는 윤문 원칙 문서.
 PRINCIPLES_DOC = "polishing-principles"
-# 의미 수정의 검토 묶음(이름, 규칙 문서)과 수정안을 적용하는 순서. 윤문 원칙을 뺀
-# 규칙 문서가 정확히 한 묶음에 든다. 문장 경계와 구성을 바꾸는 묶음을 먼저 적용해
-# 뒤 묶음의 수정안이 바뀐 문장 위에 얹히게 한다.
+# 의미 수정의 검토 묶음(이름, 규칙 문서)과 수정안을 적용하는 순서.
+# 명세: epistemic-structure/specification/polishing-procedure.md "규칙 검토는 세 묶음으로 나눠 동시에 한다"
 REVIEW_BUNDLES = (
     ("structure", ("composition", "bullets-and-prose", "document-temporality")),
     ("wording", ("vocabulary", "sentence", "format")),
