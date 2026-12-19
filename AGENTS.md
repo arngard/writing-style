@@ -28,7 +28,7 @@ tags: [규칙, 문서관리]
 
 writing-style 고유 규범:
 
-- 글쓰기 지식의 배치: 새 글쓰기 지식, 근거, 규정을 어느 범주와 `implementation`에 둘지는 [AGENTS/category-placement.md](AGENTS/category-placement.md)를 따른다. 상류 범주 판별에 대한 보탬이며 등재는 [epistemic-structure/AGENTS.md](epistemic-structure/AGENTS.md)에 있다.
+- 글쓰기 지식의 배치: 새 글쓰기 지식, 근거, 규정을 어느 범주와 `implementation`에 둘지는 [epistemic-structure/AGENTS/category-placement.md](epistemic-structure/AGENTS/category-placement.md)를 따른다. 상류 범주 판별에 대한 보탬이며 등재는 [epistemic-structure/AGENTS.md](epistemic-structure/AGENTS.md)에 있다.
 - 문서의 자리: 새 문서를 둘 자리를 정하거나 문서를 옮길 때는 독자 시점의 배치 원칙 [AGENTS/audience-aware-document-placement.md](AGENTS/audience-aware-document-placement.md)를 읽는다.
 - 평서문 기록: 평서문 기록을 쓰거나 윤문할 때는 [epistemic-structure/specification/plain-prose-rules.md](epistemic-structure/specification/plain-prose-rules.md)와 그 규칙 문서를 읽는다. 윤문할 때는 윤문 절차 [implementation/polishing/workflows/polish.md](implementation/polishing/workflows/polish.md)를 따른다.
 - 공개 경계: 이 레포는 공개 레포와 같게 취급한다. 비공개 레포를 이름, 경로, 내용으로 참조하지 않는다.

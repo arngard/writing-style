@@ -47,7 +47,7 @@ description: 사용자의 모든 글쓰기에 대한 정식 규약 워크스페�
 
 ## 구성
 
-에피스테믹 워크스페이스 스캐폴드([arngard/epistemic-workspace-scaffold](https://github.com/arngard/epistemic-workspace-scaffold))를 `upstream`으로 상속한다. 영역별로 담는 것은 [AGENTS/category-placement.md](AGENTS/category-placement.md)가 정한다.
+에피스테믹 워크스페이스 스캐폴드([arngard/epistemic-workspace-scaffold](https://github.com/arngard/epistemic-workspace-scaffold))를 `upstream`으로 상속한다. 영역별로 담는 것은 [epistemic-structure/AGENTS/category-placement.md](epistemic-structure/AGENTS/category-placement.md)가 정한다.
 
 | 영역 | 담는 것 |
 |------|---------|

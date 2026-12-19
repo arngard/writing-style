@@ -7,17 +7,17 @@ description: 글쓰기 지식을 네 범주와 구현 영역 중 어디에 두�
 
 # 글쓰기 지식은 성격에 따라 네 범주와 구현 영역에 나눠 둔다
 
-이 레포에서 글쓰기에 관한 지식, 근거, 규정을 어느 자리에 두는지의 규범. 범주를 가르는 일반 규칙은 [범주 판별](../epistemic-structure/AGENTS/epistemic-rules.md) "판별 규칙"을 먼저 따르고, 아래는 이 레포의 도메인에 맞춘 배치다.
+이 레포에서 글쓰기에 관한 지식, 근거, 규정을 어느 자리에 두는지의 규범. 범주를 가르는 일반 규칙은 [범주 판별](epistemic-rules.md) "판별 규칙"을 먼저 따르고, 아래는 이 레포의 도메인에 맞춘 배치다.
 
 ## 영역별로 담는 것
 
 | 영역 | 담는 것 | 예 |
 |------|---------|-----|
-| [ontology/](../epistemic-structure/ontology/AGENTS.md) | 글 갈래와 글쓰기 개념의 정의 | 평서문 기록, 회고, 창작, 주석의 구분. 정식 규약과 약식 규칙. 윤문 |
-| [knowledge/](../epistemic-structure/knowledge/AGENTS.md) | 우리 결정과 무관한 외부 사실과 관찰 | 문체론과 참고 문헌, 외부 글쓰기 지침의 검토 사실 |
-| [strategy/](../epistemic-structure/strategy/AGENTS.md) | 규약의 근거와 기각한 대안, 회고 | 왜 그렇게 쓰는가, 채택하지 않은 외부 지침과 그 이유, 써 본 글의 회고와 거기서 얻은 교훈 |
-| [specification/](../epistemic-structure/specification/AGENTS.md) | 갈래별 정식 규약 본체와 규칙 문서, 규약을 적용하는 수단의 미시 설계 결정 | 평서문 기록 규약과 그 규칙 문서처럼 선언문으로 쓴 규정. 윤문 절차와 도구의 설계와 그 근거 |
-| [implementation/](../implementation/AGENTS.md) | 규약을 글에 적용하는 수단 | 규칙의 설명(예시), 기계 규칙의 치환 데이터, 검출과 수정 도구, 윤문 워크플로, 윤문 스킬 원본 |
+| [ontology/](../ontology/AGENTS.md) | 글 갈래와 글쓰기 개념의 정의 | 평서문 기록, 회고, 창작, 주석의 구분. 정식 규약과 약식 규칙. 윤문 |
+| [knowledge/](../knowledge/AGENTS.md) | 우리 결정과 무관한 외부 사실과 관찰 | 문체론과 참고 문헌, 외부 글쓰기 지침의 검토 사실 |
+| [strategy/](../strategy/AGENTS.md) | 규약의 근거와 기각한 대안, 회고 | 왜 그렇게 쓰는가, 채택하지 않은 외부 지침과 그 이유, 써 본 글의 회고와 거기서 얻은 교훈 |
+| [specification/](../specification/AGENTS.md) | 갈래별 정식 규약 본체와 규칙 문서, 규약을 적용하는 수단의 미시 설계 결정 | 평서문 기록 규약과 그 규칙 문서처럼 선언문으로 쓴 규정. 윤문 절차와 도구의 설계와 그 근거 |
+| [implementation/](../../implementation/AGENTS.md) | 규약을 글에 적용하는 수단 | 규칙의 설명(예시), 기계 규칙의 치환 데이터, 검출과 수정 도구, 윤문 워크플로, 윤문 스킬 원본 |
 
 ## 피드백은 해당 규정을 고쳐 반영한다
 
@@ -33,7 +33,7 @@ description: 글쓰기 지식을 네 범주와 구현 영역 중 어디에 두�
 
 ## 구현 영역은 규약을 글에 적용하는 수단을 담는다
 
-`implementation/`은 규약 본문을 두지 않고, 규약을 글에 적용하는 수단을 담는다. 규칙 본문은 `specification`의 규칙 문서에 둔다. 명세는 `specification`에만 둔다는 범주 판별을 따르기 때문이다. 이렇게 나눈 근거와 기각안은 [2026-11-23 윤문 도구 구성 개편 설계.md](../epistemic-structure/strategy/2026-11-23%20윤문%20도구%20구성%20개편%20설계.md)에 있다.
+`implementation/`은 규약 본문을 두지 않고, 규약을 글에 적용하는 수단을 담는다. 규칙 본문은 `specification`의 규칙 문서에 둔다. 명세는 `specification`에만 둔다는 범주 판별을 따르기 때문이다. 이렇게 나눈 근거와 기각안은 [2026-11-23 윤문 도구 구성 개편 설계.md](../strategy/2026-11-23%20윤문%20도구%20구성%20개편%20설계.md)에 있다.
 
 - 하위 프로젝트 `implementation/polishing/`이 규칙의 설명(예시), 기계 규칙의 치환 데이터, 검출과 수정 도구, 윤문 워크플로, 윤문 스킬 원본을 담는다.
 - 기계 규칙의 규정 문장은 규칙 문서에 남는다. 기계 규칙 파일은 그 규칙 이름을 가리키며 치환 데이터만 담는다. 기계 규칙 파일에는 기계가 문맥 없이 확정할 수 있는 치환만 둔다. 확정할 수 없는 형태는 규칙 문서의 후보 검출 패턴으로 두고 의미 검토가 판정한다.
@@ -42,4 +42,4 @@ description: 글쓰기 지식을 네 범주와 구현 영역 중 어디에 두�
 
 ## 외부 독자를 위한 문서는 진입점에서 닿게 둔다
 
-다른 레포의 윤문 에이전트는 [README.md](../README.md)에서 들어온다. 새 규약이나 규칙 문서를 추가하면 README의 읽는 순서와 [specification/INDEX.md](../epistemic-structure/specification/INDEX.md)의 문서 목록에서 닿는지 확인한다. 배치 원칙의 일반론은 [audience-aware-document-placement.md](audience-aware-document-placement.md)다.
+다른 레포의 윤문 에이전트는 [README.md](../../README.md)에서 들어온다. 새 규약이나 규칙 문서를 추가하면 README의 읽는 순서와 [specification/INDEX.md](../specification/INDEX.md)의 문서 목록에서 닿는지 확인한다. 배치 원칙의 일반론은 [audience-aware-document-placement.md](../../AGENTS/audience-aware-document-placement.md)다.

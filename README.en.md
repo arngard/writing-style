@@ -47,7 +47,7 @@ The target of polishing is the text in that repository; this repository is read 
 
 ## Structure
 
-This repository inherits the [epistemic workspace scaffold](https://github.com/arngard/epistemic-workspace-scaffold) as `upstream`. What each area holds is set by [AGENTS/category-placement.md](AGENTS/category-placement.md).
+This repository inherits the [epistemic workspace scaffold](https://github.com/arngard/epistemic-workspace-scaffold) as `upstream`. What each area holds is set by [epistemic-structure/AGENTS/category-placement.md](epistemic-structure/AGENTS/category-placement.md).
 
 | Area | Holds |
 |------|-------|
