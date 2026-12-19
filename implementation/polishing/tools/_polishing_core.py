@@ -1082,15 +1082,19 @@ def _dedent4(body: str) -> str:
     return body[c:].strip() if w >= 4 else body.strip()
 
 
-def rule_doc_paths(root: Path) -> List[Path]:
-    """규칙 문서 폴더의 규칙 문서들(디스크립터와 색인 제외)."""
-    folder = root / RULES_DIR_REL
+def _md_docs(root: Path, rel: str) -> List[Path]:
+    """폴더 rel의 문서들(디스크립터와 색인 제외)."""
+    folder = root / rel
     if not folder.is_dir():
         return []
     return sorted(
         p for p in folder.glob("*.md")
         if p.is_file() and p.name not in NON_RULE_FILES and not INDEX_PAGE_RE.match(p.name)
     )
+
+
+def rule_doc_paths(root: Path) -> List[Path]:
+    return _md_docs(root, RULES_DIR_REL)
 
 
 def load_rule_docs(root: Path) -> List[RuleDoc]:
@@ -1152,20 +1156,18 @@ def parse_explanation_doc(path: Path, text: Optional[str] = None) -> List[Explan
             rm = _RULE_LINE_RE.match(body.strip())
             if rm:
                 rules = re.findall(r"`([^`]+)`", rm.group(1))
+            elif body.strip().startswith("규칙:"):
+                # 형식이 틀린 규칙 줄을 규칙 없음으로 넘기면 설명이 조용히 빠진다.
+                raise ToolError(
+                    f"Malformed rule line. {path}:{j + 1}행 규칙 줄은 "
+                    f"'규칙: `이름`' 형태다: {body.strip()!r}")
             break
         out.append(ExplanationSection(m.group(2), rules, idx + 1))
     return out
 
 
 def explanation_doc_paths(root: Path) -> List[Path]:
-    """설명 문서 폴더의 설명 문서들(디스크립터와 색인 제외)."""
-    folder = root / EXPLANATIONS_DIR_REL
-    if not folder.is_dir():
-        return []
-    return sorted(
-        p for p in folder.glob("*.md")
-        if p.is_file() and p.name not in NON_RULE_FILES and not INDEX_PAGE_RE.match(p.name)
-    )
+    return _md_docs(root, EXPLANATIONS_DIR_REL)
 
 
 def explanation_index(root: Path) -> Dict[str, List[Tuple[Path, ExplanationSection]]]:

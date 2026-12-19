@@ -93,6 +93,13 @@ class AuditExtensionTest(unittest.TestCase):
         self.assertIn(("violation", core.MECHANICAL_DIR_REL + "/broken.json"),
                       [(s, p) for s, p, _m in found])
 
+    def test_malformed_rule_line_is_violation(self):
+        complete(self.fx)
+        self.fx.write(core.EXPLANATIONS_DIR_REL + "/vocabulary.md",
+                      "# 설명\n\n## 예시 낱말\n\n규칙: sample-word\n")
+        found = [(s, m) for s, _p, m in run_ext(self.fx.root) if s == "violation"]
+        self.assertTrue(any("5행 규칙 줄" in m for _s, m in found), found)
+
     def test_explanation_rule_must_exist(self):
         complete(self.fx)
         self.fx.write(core.EXPLANATIONS_DIR_REL + "/vocabulary.md",
