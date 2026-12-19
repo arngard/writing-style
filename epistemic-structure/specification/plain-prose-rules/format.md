@@ -1,6 +1,6 @@
 ---
 date created: 2026-11-23
-date modified: 2026-11-23
+date modified: 2026-12-19
 tags: [specification, 평서문, 규약, 서식, 부호]
 description: 평서문 기록 규약의 서식과 기호 규칙 문서. 서식 강조의 절제, 이모지와 장식 기호 배제, 문장 부호의 ASCII 표기, 부호 자체를 가리키는 표기와 원형을 쓰는 영역, 표의 크기
 ---
@@ -54,10 +54,6 @@ description: 평서문 기록 규약의 서식과 기호 규칙 문서. 서식 �
 - 인용 블록
 - 레퍼런스: `reference/` 아래 원본과 인용한 외부 자료
 - UI 구현체: 화면에 표시되는 문자열을 담은 코드와 리소스
-
-### 설명
-
-- [format.md](../../../implementation/polishing/explanations/format.md) "부호 자체를 가리킬 때는 이름과 코드포인트로 쓴다"
 
 ## 표의 크기는 내용이 정한다 `table-size`
 

@@ -1,6 +1,6 @@
 ---
 date created: 2026-11-23
-date modified: 2026-11-24
+date modified: 2026-12-19
 tags: [implementation, 윤문, 도구]
 description: 정식 규약을 글에 적용하는 하위 프로젝트의 구성, 기술 스택, 도구 실행 방법, 시험 실행
 ---
@@ -17,7 +17,7 @@ description: 정식 규약을 글에 적용하는 하위 프로젝트의 구성,
 | [mechanical/](mechanical/) | 기계 규칙의 치환 데이터. JSON 파일 하나가 규칙 하나다 |
 | [workflows/](workflows/) | 검출, 윤문, 규칙 변경 절차 |
 | [skill/](skill/) | 윤문 스킬 원본 |
-| `explanations/` | 규칙의 예시. 규칙 문서의 `### 설명` 절이 링크한다 |
+| `explanations/` | 규칙의 예시. 절마다 `규칙:` 줄이 규칙 이름으로 그 규칙을 가리킨다 |
 
 ## 기술 스택
 
@@ -52,8 +52,8 @@ description: 정식 규약을 글에 적용하는 하위 프로젝트의 구성,
 
 - 규칙 절은 `` ## <규칙 제목> `<규칙 이름>` `` 형태의 제목이다. 규칙 이름은 영문 소문자 케밥 케이스다.
 - `### 후보 검출 패턴` 아래 코드 블록(펜스 종류와 info string은 가리지 않는다)의 비지 않은 줄 하나가 정규식 하나다. 비ASCII 부호는 `\u00B7`처럼 이스케이프로 쓴다.
-- `### 기계 규칙` 아래 링크는 `mechanical/`의 JSON을, `### 설명` 아래 링크와 그 뒤 큰따옴표 절 제목은 설명 문서의 절을 가리킨다. 절 제목은 줄 끝의 큰따옴표까지 읽으므로 제목 안에 큰따옴표가 들어가도 된다.
-- 규칙 절 안의 다른 `###` 절(판정 등)은 규칙 본문의 일부로 읽고, 본문 없이 `### 설명`만 있는 규칙도 받는다.
+- 규칙 절 안의 다른 `###` 절(판정 등)은 규칙 본문의 일부로 읽고, 제목만 있고 본문이 없는 규칙도 받는다.
+- 규칙 문서는 설명 문서와 기계 규칙 파일을 링크하지 않는다. 도구는 설명 문서 절의 `규칙:` 줄과 기계 규칙 JSON의 `rule` 값으로 규칙의 설명과 기계 규칙을 찾는다.
 - 설명 문서의 절은 제목 바로 아래 `` 규칙: `<규칙 이름>` `` 줄을 둔다. 한 절이 여러 규칙의 설명이면 `` 규칙: `<이름>`, `<이름>` ``처럼 쉼표로 나열한다.
 
 ## 시험
@@ -64,4 +64,4 @@ description: 정식 규약을 글에 적용하는 하위 프로젝트의 구성,
 python -B -m unittest discover -s implementation/polishing/tools/tests -v
 ```
 
-구성 검사(규칙 이름, 설명과 기계 규칙의 양방향 일치, 정규식 컴파일, 이 폴더 문서의 링크)는 감사 확장 [polishing_rules.py](../../AGENTS/audit-checks/polishing_rules.py)가 맡고, 형식 감사 `python -B AGENTS/epistemic-rules/tools/audit.py .`가 실행한다.
+구성 검사(규칙 이름, 설명과 기계 규칙이 가리키는 규칙의 존재, 정규식 컴파일, 이 폴더 문서의 링크)는 감사 확장 [polishing_rules.py](../../AGENTS/audit-checks/polishing_rules.py)가 맡고, 형식 감사 `python -B AGENTS/epistemic-rules/tools/audit.py .`가 실행한다.

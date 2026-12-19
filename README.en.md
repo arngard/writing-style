@@ -28,7 +28,7 @@ First determine the genre of the text. Genres are defined in [epistemic-structur
 
 How to handle a genre without rule files is in the first step of the polishing workflow.
 
-When polishing plain-prose records, read the following rule documents at the times listed. Examples for each rule are in the explanation documents that the rule's `### 설명` (explanation) section links to.
+When polishing plain-prose records, read the following rule documents at the times listed. Examples for each rule are in the explanation documents under [implementation/polishing/explanations/](implementation/polishing/explanations/); each section's `규칙:` (rule) line names the rule it illustrates.
 
 | Rule document | When to read |
 |---------------|--------------|
