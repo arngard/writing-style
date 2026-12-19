@@ -9,9 +9,8 @@ description: 작업의 계층 구조와 다음 작업 포인터
 
 > 작업의 계층 구조와 다음 작업 포인터. 노드 유형, 표기, 갱신 규칙, 삭제 규칙은 [task-tree.md](AGENTS/epistemic-rules/task-tree.md)에 있다.
 
-- [/] 스캐폴드 5f95a23(범주 사이 링크의 방향 규칙, 최상위 범주 direction 신설, 범주를 내용으로 정하는 기준, 분량 상한 5,000자)을 흡수한다
+- [x] 스캐폴드 5f95a23(범주 사이 링크의 방향 규칙, 최상위 범주 direction 신설, 범주를 내용으로 정하는 기준, 분량 상한 5,000자)을 흡수한다
   - 설명: upstream 머지로 흡수하고, strategy 문서를 내용으로 지향(direction)과 진단, 방안(strategy)으로 갈라 옮긴 문서의 링크와 코드 경로를 고친다. 바뀐 규범을 인용하는 문서와 대조한다.
-  - 브랜치: chore/261220-upstream-sync-5f95a23
 
 - [ ] 스캐폴드 시간성 규범의 동결 조항을 소급 적용에 맞춰 개정하도록 상류에 올린다
   - 설명: `@arngard` 2026-11-21 결정. 종결된 문서도 규약에 어긋난 부분은 소급해 규약에 맞추고, 규약이 그 문서에 두지 않기로 한 내용도 걷는다. 상속 `document-temporality.md` "날짜 프리픽스의 의미와 종결 신호"는 종결 문서에 의미 내용을 바꾸지 않는 편집만 허용해 이 범위와 어긋난다. 개정이 들어오면 약식 규칙 자리 표에 시간성 규범을 올린다.
@@ -50,5 +49,5 @@ description: 작업의 계층 구조와 다음 작업 포인터
   - 설명: 2026-11-24 윤문 속도 개선(검토 묶음, `--lines` 범위 옵션)은 Windows의 Python 3.15에서만 시험을 돌렸고, Python 3.9는 구문 검사만 했다. macOS 머신에서 `python3 -B -m unittest discover -s implementation/polishing/tools/tests -v`를, 가능하면 Python 3.9로 돌린다.
 
 
-- [ ] 다음 상류 흡수 뒤 분량 경고 해소와 명세 덮어쓰기 삭제를 확인한다
+- [x] 다음 상류 흡수 뒤 분량 경고 해소와 명세 덮어쓰기 삭제를 확인한다
   - 설명: 상류가 분량 상한을 5,000자로 올리고 미시 설계 결정과 명세 초안의 자리를 정했다. 2026-12-19에 분량 경고 판정 노드를 흡수 전인데 새 상한 전제로 닫았다. 흡수 뒤 자체 감사의 size 경고가 모두 사라졌는지 보고, [specification/AGENTS.md](../epistemic-structure/specification/AGENTS.md)와 [epistemic-structure/AGENTS.md](../epistemic-structure/AGENTS.md)의 덮어쓰기 가운데 상류 사본과 같아진 항목을 지운다.
