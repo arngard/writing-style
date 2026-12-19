@@ -47,4 +47,4 @@ importance 상: 이 레포의 규약은 사용자의 다른 모든 글쓰기와 
 ## 참고
 
 - ref: [direction/project-overview.md](../direction/project-overview.md) - 이 결정이 기준점으로 삼는 목적
-- see: [why-preserve-over-compress.md](why-preserve-over-compress.md) - 압축보다 보존을 우선하는 근거
+- ref: [why-preserve-over-compress.md](why-preserve-over-compress.md) - 압축보다 보존을 우선하는 근거
