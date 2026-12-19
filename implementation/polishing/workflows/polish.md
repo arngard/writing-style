@@ -6,18 +6,18 @@ description: 글을 평서문 기록 규약에 맞게 고치는 윤문 절차. �
 ---
 
 # 윤문 절차
- 검토 묶음, 동시 실행, 재검토 상한, 범위 윤문을 이렇게 정한 근거는 [2026-11-24 윤문 속도 개선 설계.md](../../../epistemic-structure/specification/2026-11-24%20윤문%20속도%20개선%20설계.md)에 있다.
-글을 이 레포의 정식 규약에 맞게 고치는 절차다. 아래 `<도구>`는 이 레포의 `implementation/polishing/tools/` 절대 경로이고, 규칙 문서는 [plain-prose-rules/](../../../epistemic-structure/specification/plain-prose-rules/)에 있다.
+
+글을 이 레포의 정식 규약에 맞게 고치는 절차다. 아래 `<도구>`는 이 레포의 `implementation/polishing/tools/` 절대 경로이고, 규칙 문서는 [plain-prose-rules/](../../../epistemic-structure/specification/plain-prose-rules/)에 있다. 이 절차는 윤문 절차 명세 [polishing-procedure.md](../../../epistemic-structure/specification/polishing-procedure.md)를 구현한다. 검토 묶음, 동시 실행, 재검토 상한, 범위 윤문의 설계와 근거는 그 명세에 있다.
 
 ## 순서
 
-1. 갈래를 정한다. 갈래 정의는 [writing-genres.md](../../../epistemic-structure/ontology/writing-genres.md)에 있다. 갈래 규약이 아직 없는 갈래(회고, 창작, 주석)는 사실 서술 부분에 평서문 기록 규약을 적용한다 (ref: [writing-genres.md](../../../epistemic-structure/ontology/writing-genres.md) "경계").
+1. 갈래를 정한다. 갈래 정의는 [writing-genres.md](../../../epistemic-structure/ontology/writing-genres.md)에 있다. 갈래 규약이 아직 없는 갈래(회고, 창작, 주석)는 사실 서술 부분에 평서문 기록 규약을 적용한다 (ref: [plain-prose-rules.md](../../../epistemic-structure/specification/plain-prose-rules.md)).
 2. 고치기 전 원본을 보관한다. 이후 모든 대조의 기준이다. 보관본은 대상 글이 있는 쪽의 임시 자리에 두고 이 레포에 남기지 않는다.
 3. 기계 수정과 그 전후의 보존 검사를 한다.
    - `python <도구>/fix.py <글> --write`로 고친다. 파일이 아니면 `python <도구>/fix.py -`의 표준 출력을 받는다.
    - `python <도구>/check_preservation.py <원본> <고친 글> --mechanical`로 대조한다. 종료 코드 3(채택 금지)이면 기계 수정 결과를 버리고 원본으로 되돌린다. 산문이 아닌 영역이 바뀐 것이라 도구의 결함이므로 결과를 보고에 적는다.
 4. 의미 수정을 한다. 검토 묶음마다 맥락 없는 검토자가 수정안을 낸다.
-   - 검토 묶음은 셋이고, 아래 순서로 적용한다. 문장 경계와 구성을 바꾸는 묶음을 먼저 적용해 뒤 묶음의 수정안이 바뀐 문장 위에 얹히게 하기 위해서다. 모든 검토자는 [polishing-principles.md](../../../epistemic-structure/specification/plain-prose-rules/polishing-principles.md)를 함께 읽는다.
+   - 검토 묶음은 셋이고, 아래 순서로 적용한다. 묶음 구성과 순서는 [polishing-procedure.md](../../../epistemic-structure/specification/polishing-procedure.md) "규칙 검토는 세 묶음으로 나눠 동시에 한다"를 따른다. 모든 검토자는 [polishing-principles.md](../../../epistemic-structure/specification/plain-prose-rules/polishing-principles.md)를 함께 읽는다.
 
      | 묶음 | 규칙 문서 |
      |---|---|
