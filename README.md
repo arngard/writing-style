@@ -1,6 +1,6 @@
 ---
 date created: 2026-04-18
-date modified: 2026-11-23
+date modified: 2026-12-19
 tags: [소개]
 description: 사용자의 모든 글쓰기에 대한 정식 규약 워크스페이스의 소개, 윤문의 정의와 윤문 절차, 갈래별 규약 파일, 규칙 문서를 읽는 때, 영역 구성
 ---
@@ -28,7 +28,7 @@ description: 사용자의 모든 글쓰기에 대한 정식 규약 워크스페�
 
 규약 파일이 없는 갈래를 다루는 법은 윤문 절차의 첫 단계에 있다.
 
-평서문 기록을 윤문할 때 읽는 규칙 문서와 읽는 때는 다음과 같다. 각 규칙의 예시는 규칙의 `### 설명` 절이 가리키는 설명 문서에 있다.
+평서문 기록을 윤문할 때 읽는 규칙 문서와 읽는 때는 다음과 같다. 각 규칙의 예시는 [implementation/polishing/explanations/](implementation/polishing/explanations/)의 설명 문서에 있고, 절마다 `규칙:` 줄이 그 예시가 보이는 규칙의 이름을 적는다.
 
 | 규칙 문서 | 읽는 때 |
 |-----------|---------|
@@ -47,14 +47,14 @@ description: 사용자의 모든 글쓰기에 대한 정식 규약 워크스페�
 
 ## 구성
 
-에피스테믹 워크스페이스 스캐폴드([arngard/epistemic-workspace-scaffold](https://github.com/arngard/epistemic-workspace-scaffold))를 `upstream`으로 상속한다. 영역별로 담는 것은 [epistemic-structure/specification/category-placement.md](epistemic-structure/specification/category-placement.md)가 정한다.
+에피스테믹 워크스페이스 스캐폴드([arngard/epistemic-workspace-scaffold](https://github.com/arngard/epistemic-workspace-scaffold))를 `upstream`으로 상속한다. 영역별로 담는 것은 [epistemic-structure/AGENTS/category-placement.md](epistemic-structure/AGENTS/category-placement.md)가 정한다.
 
 | 영역 | 담는 것 |
 |------|---------|
 | `epistemic-structure/ontology/` | 글 갈래와 글쓰기 개념의 정의 |
 | `epistemic-structure/knowledge/` | 외부 사실, 외부 지침의 검토 |
 | `epistemic-structure/strategy/` | 규약의 근거, 기각한 대안, 회고 |
-| `epistemic-structure/specification/` | 갈래별 정식 규약 본체 |
+| `epistemic-structure/specification/` | 갈래별 정식 규약 본체, 윤문 절차와 도구의 미시 설계 결정 |
 | `implementation/` | 규약을 글에 적용하는 수단(규칙의 설명, 윤문 도구, 윤문 절차, 윤문 스킬 원본) |
 
 운영 지침의 단일 진입점은 [AGENTS.md](AGENTS.md)다.

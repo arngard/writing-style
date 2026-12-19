@@ -1,6 +1,6 @@
 ---
 date created: 2026-11-23
-date modified: 2026-11-23
+date modified: 2026-12-19
 tags: [specification, 평서문, 규약, 참조]
 description: 평서문 기록 규약의 참조 규칙 문서. 본문 링크 우선, 표지 세 가지(ref:, sub:, see:)의 판정과 형태, 참조의 자리, 지시어 조준과 부분 지칭, 코드 주석, 표지 생략, 옛 표기 cf., ref.의 교정
 ---
@@ -14,10 +14,6 @@ description: 평서문 기록 규약의 참조 규칙 문서. 본문 링크 우�
 - 링크는 본문 문장에 녹이는 것을 우선하고, 녹인 링크에는 표지를 달지 않는다. 본문에 녹일 마땅한 자리가 없는데 링크가 필요할 때만 참조를 따로 둔다.
 
 링크를 지웠을 때 문장이 깨지면 녹인 링크다. 명사에 바로 붙인 동격 괄호 링크도 그 명사를 가리키는 녹인 링크로 본다. 녹인 링크에는 표지를 달지 않는다.
-
-### 설명
-
-- [reference.md](../../../implementation/polishing/explanations/reference.md) "본문에 녹일 수 있는 링크는 본문에 녹인다"
 
 ## 따로 둔 참조는 이 문서가 대상에 기대는 방식으로 표지한다 `marker-choice`
 
@@ -34,10 +30,6 @@ description: 평서문 기록 규약의 참조 규칙 문서. 본문 링크 우�
 같은 문서 안의 절이나 문장을 가리키는 참조도 따로 두었으면 같은 표지를 쓰고, 판정은 지금 문장이나 절이 대상 절에 무엇을 기대는지로 한다. 문서 간 참조와 형태를 같게 두어 독자가 참조를 읽을 때 따로 생각할 일을 없앤다. 같은 문서 안이라고 해서 기계적으로 `see:`로 두지 않는다.
 
 둘 이상에 해당하면 `ref:`, `sub:`, `see:` 순서로 앞의 것을 고른다. 요약이 정본을 가리킬 때 요약만으로 이해되면 `ref:`가 아니라 `sub:`다.
-
-### 설명
-
-- [reference.md](../../../implementation/polishing/explanations/reference.md) "따로 둔 참조는 이 문서가 대상에 기대는 방식으로 표지한다"
 
 ## 표지 뒤에는 대상을 적는다 `marker-form`
 
@@ -58,22 +50,10 @@ description: 평서문 기록 규약의 참조 규칙 문서. 본문 링크 우�
 (?<![\w])(?i:ref|sub|see)\uFF1A
 ```
 
-### 기계 규칙
-
-- [marker-form.json](../../../implementation/polishing/mechanical/marker-form.json)
-
-### 설명
-
-- [reference.md](../../../implementation/polishing/explanations/reference.md) "표지 뒤에는 대상을 적는다"
-
 ## 자리는 문맥으로 고르고, 엄격한 인용에는 각주를 쓴다 `reference-placement`
 
 - 문장 끝 괄호, 문단 뒤, 의미가 응집된 절 안의 독립된 줄, 문서 끝 "참고" 절이 모두 자연스럽다.
 - 특정 문장을 엄격하게 인용할 때(연구 기록, 학술 인용, 타인이나 타 매체의 인용)는 각주를 쓴다. 각주 안에서도 같은 규칙을 따른다.
-
-### 설명
-
-- [reference.md](../../../implementation/polishing/explanations/reference.md) "자리는 문맥으로 고르고, 엄격한 인용에는 각주를 쓴다"
 
 ## 지시어로 대상을 직접 조준한 참조는 표지로 바꾸지 않는다 `demonstrative-aiming`
 
@@ -94,10 +74,6 @@ description: 평서문 기록 규약의 참조 규칙 문서. 본문 링크 우�
 (?<![가-힣])(?:위|아래|앞|상기)[ \t]+(?:문단|단락|절|항목|목록|표|그림|각주|예시)(?:(?![가-힣])|(?=[은는이가을를의에과와도로]))
 (?<![가-힣])(?:전자|후자)(?=[은는이가을를의와과도로])
 ```
-
-### 설명
-
-- [reference.md](../../../implementation/polishing/explanations/reference.md) "자리는 문맥으로 고르고, 엄격한 인용에는 각주를 쓴다"
 
 ## 코드 주석의 표지 `code-comment-markers`
 

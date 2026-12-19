@@ -60,10 +60,6 @@ description: 시험용 규칙 문서
 가나다
 ```
 
-### 설명
-
-- [vocabulary.md](../../../implementation/polishing/explanations/vocabulary.md) "예시 낱말"
-
 ## 들여쓴 패턴 규칙 `indented-pattern`
 
 본문.
@@ -89,10 +85,6 @@ description: 시험용 규칙 문서
 ## 표지 형태 `marker-form`
 
 형태는 소문자 표지, 콜론, 공백 한 칸, 링크다.
-
-### 기계 규칙
-
-- [marker-form.json](../../../implementation/polishing/mechanical/marker-form.json)
 """
 
 RULE_DOC_PRINCIPLES = """---

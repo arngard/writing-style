@@ -1,6 +1,6 @@
 ---
 date created: 2026-04-18
-date modified: 2026-12-15
+date modified: 2026-12-19
 tags: [worklog]
 description: 작업의 계층 구조와 다음 작업 포인터
 ---
@@ -26,7 +26,7 @@ description: 작업의 계층 구조와 다음 작업 포인터
 
 - [/] 2026-10-24 의미 감사 발견 사항 처리
   - [ ] 감사가 확실하지 않음으로 남긴 판단을 사용자와 정한다
-    - 설명: [audience-aware-document-placement.md](../epistemic-structure/specification/audience-aware-document-placement.md)의 주 위치(상류 격상, 또는 인스턴스 유지 시 워크스페이스 운영 규범이라 `AGENTS/` 옆 낱개 문서).
+    - 설명: [audience-aware-document-placement.md](../AGENTS/audience-aware-document-placement.md)는 워크스페이스 운영 규범이라 2026-12-19에 인스턴스 규범 자리(루트 `AGENTS/` 옆 낱개 문서)로 옮겼다. 남은 판단은 상류 규범으로 격상할지다.
 
 - [/] 2026-10-28 흡수 의미 정합 검토 발견 사항 처리
   - [ ] 정식 규약에 없는 상류 약식 규칙 조항을 들일지 정한다
@@ -45,5 +45,6 @@ description: 작업의 계층 구조와 다음 작업 포인터
 - [ ] macOS와 Python 3.9에서 윤문 도구 시험을 돌려 확인한다
   - 설명: 2026-11-24 윤문 속도 개선(검토 묶음, `--lines` 범위 옵션)은 Windows의 Python 3.15에서만 시험을 돌렸고, Python 3.9는 구문 검사만 했다. macOS 머신에서 `python3 -B -m unittest discover -s implementation/polishing/tools/tests -v`를, 가능하면 Python 3.9로 돌린다.
 
-- [ ] 윤문 도구 개편으로 생긴 분량 경고 3건과 절 참조 경고를 판정한다
-  - 설명: 개편 머지 시점(2026-11-23) 형식 감사가 새로 낸 경고다. 분량 경고는 `plain-prose-rules/reference.md`(공백 제외 5,435자), `plain-prose-rules/vocabulary.md`(4,245자), `README.en.md`(4,415자)이며, 여러 관심사가 섞였으면 나누고 한 관심사로 응집되면 수용 근거를 적는다. 절 참조 경고는 `vocabulary.md`가 설명 문서의 절 `'따로, 다른'의 뜻으로 "별"을 홀로 쓰지 않는다`를 가리키는 링크다. 대상 제목은 있고, 상류 형식 감사가 절 이름을 첫 큰따옴표에서 끊어 읽는 오탐이다. 상류 도구를 고칠지, 이 레포에서 수용할지 정한다.
+
+- [ ] 다음 상류 흡수 뒤 분량 경고 해소와 명세 덮어쓰기 삭제를 확인한다
+  - 설명: 상류가 분량 상한을 5,000자로 올리고 미시 설계 결정과 명세 초안의 자리를 정했다. 2026-12-19에 분량 경고 판정 노드를 흡수 전인데 새 상한 전제로 닫았다. 흡수 뒤 자체 감사의 size 경고가 모두 사라졌는지 보고, [specification/AGENTS.md](../epistemic-structure/specification/AGENTS.md)와 [epistemic-structure/AGENTS.md](../epistemic-structure/AGENTS.md)의 덮어쓰기 가운데 상류 사본과 같아진 항목을 지운다.

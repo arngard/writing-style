@@ -7,10 +7,11 @@
   REGION_KINDS다. 판별하지 못한 구문(닫히지 않은 펜스, 닫히지 않은 front matter,
   짝 없는 백틱, 닫히지 않은 HTML 주석)은 그 뒤를 산문이 아닌 영역으로 본다.
   고치지 말아야 할 곳을 고치는 것보다 고칠 곳을 놓치는 편이 안전하기 때문이다.
-- 규칙 문서 파서(parse_rule_doc): `## <제목> `<규칙 이름>`` 절, 그 아래
-  `### 후보 검출 패턴`의 코드 블록(한 줄에 정규식 하나), `### 기계 규칙`과
-  `### 설명`의 링크를 읽는다.
+- 규칙 문서 파서(parse_rule_doc): `## <제목> `<규칙 이름>`` 절과 그 아래
+  `### 후보 검출 패턴`의 코드 블록(한 줄에 정규식 하나)을 읽는다.
 - 설명 문서 파서(parse_explanation_doc): 절 제목 바로 아래 `규칙: `<이름>`` 줄을 읽는다.
+  규칙의 설명은 explanation_index가 설명 문서 쪽의 이 줄로 찾는다. 명세(규칙 문서)는
+  구현(설명 문서, 기계 규칙)을 가리키지 않고, 구현이 규칙 이름으로 명세를 가리킨다.
 - 기계 규칙 파서(load_mechanical): JSON 파일 하나가 규칙 하나다.
 - 기계 규칙 적용(apply_mechanical): 산문 영역 안에 완전히 든 일치만 바꾼다.
 
@@ -57,9 +58,8 @@ RULE_DOC_NAMES = (
 )
 # 모든 검토자가 함께 읽는 윤문 원칙 문서.
 PRINCIPLES_DOC = "polishing-principles"
-# 의미 수정의 검토 묶음(이름, 규칙 문서)과 수정안을 적용하는 순서. 윤문 원칙을 뺀
-# 규칙 문서가 정확히 한 묶음에 든다. 문장 경계와 구성을 바꾸는 묶음을 먼저 적용해
-# 뒤 묶음의 수정안이 바뀐 문장 위에 얹히게 한다.
+# 의미 수정의 검토 묶음(이름, 규칙 문서)과 수정안을 적용하는 순서.
+# 명세: epistemic-structure/specification/polishing-procedure.md "규칙 검토는 세 묶음으로 나눠 동시에 한다"
 REVIEW_BUNDLES = (
     ("structure", ("composition", "bullets-and-prose", "document-temporality")),
     ("wording", ("vocabulary", "sentence", "format")),
@@ -71,8 +71,6 @@ INDEX_PAGE_RE = re.compile(r"^INDEX(?:[2-9]|[1-9]\d+)?\.md$")
 
 RULE_NAME_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 PATTERNS_HEADING = "후보 검출 패턴"
-MECHANICAL_HEADING = "기계 규칙"
-EXPLANATION_HEADING = "설명"
 
 
 class ToolError(Exception):
@@ -963,13 +961,6 @@ class Pattern:
 
 
 @dataclass
-class DocLink:
-    target: str
-    line: int
-    section_title: Optional[str] = None  # 설명 링크 뒤 큰따옴표 절 제목
-
-
-@dataclass
 class RuleSection:
     title: str  # 규칙 이름 표기를 뺀 제목
     heading: str  # 제목 줄 원문(## 뒤)
@@ -980,8 +971,6 @@ class RuleSection:
     end: int
     patterns: List[Pattern] = field(default_factory=list)
     has_patterns_heading: bool = False
-    mechanical_links: List[DocLink] = field(default_factory=list)
-    explanation_links: List[DocLink] = field(default_factory=list)
 
 
 @dataclass
@@ -1004,8 +993,6 @@ _H2_RE = re.compile(r"^##[ \t]+(.*?)[ \t]*#*[ \t]*$")
 _H3_RE = re.compile(r"^###[ \t]+(.*?)[ \t]*#*[ \t]*$")
 _ANY_HEADING_RE = re.compile(r"^(#{1,6})[ \t]+(.*?)[ \t]*#*[ \t]*$")
 _NAME_SUFFIX_RE = re.compile(r"^(.*?)[ \t]*`([^`]+)`$")
-# 설명 링크 뒤 절 제목. 제목 안에 큰따옴표가 들어갈 수 있어 줄 끝의 따옴표까지 읽는다.
-_QUOTED_TITLE_RE = re.compile(r'[ \t]*"(.+)"[ \t]*$')
 
 
 def _prose_heading_lines(text: str, regions: Sequence[Region], lines) -> List[int]:
@@ -1060,7 +1047,6 @@ def _parse_subsections(text, regions, lines, heading_idx, h2_line, end_line, sec
     limit = end_line if end_line is not None else len(lines)
     h3 = [i for i in heading_idx if h2_line < i < limit and _H3_RE.match(lines[i][1])
           and not lines[i][1].startswith("####")]
-    links_all = extract_links(text, regions)
     li = LineIndex(text)
     for n_i, hi in enumerate(h3):
         name = _H3_RE.match(lines[hi][1]).group(1)
@@ -1088,21 +1074,6 @@ def _parse_subsections(text, regions, lines, heading_idx, h2_line, end_line, sec
                     except re.error as e:
                         pat.error = str(e)
                     sec.patterns.append(pat)
-        elif name in (MECHANICAL_HEADING, EXPLANATION_HEADING):
-            for link in links_all:
-                if not (a <= link.start < b):
-                    continue
-                line_no = li.line_col(link.start)[0]
-                dl = DocLink(link.target, line_no)
-                if name == EXPLANATION_HEADING:
-                    line_end = text.find("\n", link.end)
-                    tail = text[link.end + 1:line_end if line_end >= 0 else len(text)]
-                    m = _QUOTED_TITLE_RE.match(tail.rstrip("\r"))
-                    if m:
-                        dl.section_title = m.group(1)
-                    sec.explanation_links.append(dl)
-                else:
-                    sec.mechanical_links.append(dl)
 
 
 def _dedent4(body: str) -> str:
@@ -1110,15 +1081,19 @@ def _dedent4(body: str) -> str:
     return body[c:].strip() if w >= 4 else body.strip()
 
 
-def rule_doc_paths(root: Path) -> List[Path]:
-    """규칙 문서 폴더의 규칙 문서들(디스크립터와 색인 제외)."""
-    folder = root / RULES_DIR_REL
+def _md_docs(root: Path, rel: str) -> List[Path]:
+    """폴더 rel의 문서들(디스크립터와 색인 제외)."""
+    folder = root / rel
     if not folder.is_dir():
         return []
     return sorted(
         p for p in folder.glob("*.md")
         if p.is_file() and p.name not in NON_RULE_FILES and not INDEX_PAGE_RE.match(p.name)
     )
+
+
+def rule_doc_paths(root: Path) -> List[Path]:
+    return _md_docs(root, RULES_DIR_REL)
 
 
 def load_rule_docs(root: Path) -> List[RuleDoc]:
@@ -1180,9 +1155,28 @@ def parse_explanation_doc(path: Path, text: Optional[str] = None) -> List[Explan
             rm = _RULE_LINE_RE.match(body.strip())
             if rm:
                 rules = re.findall(r"`([^`]+)`", rm.group(1))
+            elif body.strip().startswith("규칙:"):
+                # 형식이 틀린 규칙 줄을 규칙 없음으로 넘기면 설명이 조용히 빠진다.
+                raise ToolError(
+                    f"Malformed rule line. {path}:{j + 1}행 규칙 줄은 "
+                    f"'규칙: `이름`' 형태다: {body.strip()!r}")
             break
         out.append(ExplanationSection(m.group(2), rules, idx + 1))
     return out
+
+
+def explanation_doc_paths(root: Path) -> List[Path]:
+    return _md_docs(root, EXPLANATIONS_DIR_REL)
+
+
+def explanation_index(root: Path) -> Dict[str, List[Tuple[Path, ExplanationSection]]]:
+    """규칙 이름 -> 그 규칙을 `규칙:` 줄에 적은 설명 절들(문서 경로, 절). 경로와 절 순서."""
+    index: Dict[str, List[Tuple[Path, ExplanationSection]]] = {}
+    for p in explanation_doc_paths(root):
+        for sec in parse_explanation_doc(p):
+            for name in sec.rules:
+                index.setdefault(name, []).append((p, sec))
+    return index
 
 
 # ---------------------------------------------------------------- 기계 규칙

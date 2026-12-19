@@ -1,6 +1,6 @@
 ---
 date created: 2026-04-18
-date modified: 2026-11-23
+date modified: 2026-12-19
 tags: [소개]
 description: Introduction to the formal-rules workspace for all of the user's writing. Polishing definition and workflow, rule files by genre, when to read each rule document, folder layout
 ---
@@ -28,7 +28,7 @@ First determine the genre of the text. Genres are defined in [epistemic-structur
 
 How to handle a genre without rule files is in the first step of the polishing workflow.
 
-When polishing plain-prose records, read the following rule documents at the times listed. Examples for each rule are in the explanation documents that the rule's `### 설명` (explanation) section links to.
+When polishing plain-prose records, read the following rule documents at the times listed. Examples for each rule are in the explanation documents under [implementation/polishing/explanations/](implementation/polishing/explanations/); each section's `규칙:` (rule) line names the rule it illustrates.
 
 | Rule document | When to read |
 |---------------|--------------|
@@ -47,14 +47,14 @@ The target of polishing is the text in that repository; this repository is read 
 
 ## Structure
 
-This repository inherits the [epistemic workspace scaffold](https://github.com/arngard/epistemic-workspace-scaffold) as `upstream`. What each area holds is set by [epistemic-structure/specification/category-placement.md](epistemic-structure/specification/category-placement.md).
+This repository inherits the [epistemic workspace scaffold](https://github.com/arngard/epistemic-workspace-scaffold) as `upstream`. What each area holds is set by [epistemic-structure/AGENTS/category-placement.md](epistemic-structure/AGENTS/category-placement.md).
 
 | Area | Holds |
 |------|-------|
 | `epistemic-structure/ontology/` | Definitions of writing genres and writing concepts |
 | `epistemic-structure/knowledge/` | External facts, reviews of external writing guidelines |
 | `epistemic-structure/strategy/` | Rationale for the rules, rejected alternatives, retrospectives |
-| `epistemic-structure/specification/` | The formal rules for each genre |
+| `epistemic-structure/specification/` | The formal rules for each genre, and micro-level design decisions of the polishing workflow and tools |
 | `implementation/` | Means of applying the rules to text (rule explanations, polishing tools, polishing workflows, the polishing skill source) |
 
 The single entry point for operating guidelines is [AGENTS.md](AGENTS.md).

@@ -1,6 +1,6 @@
 ---
 date created: 2026-11-03
-date modified: 2026-11-23
+date modified: 2026-12-19
 tags: [specification, 평서문, 규약, 어휘]
 description: 평서문 기록 규약의 어휘 규칙 문서. 정확한 용어, 의미 전달 기준의 용어 선택, 외래어와 번역어와 원문 표기, 통용 어휘, 상대 어휘, 비표준 표현의 차용, "짚다", "국면", "별", 표현 후보, 약어 병기
 ---
@@ -29,15 +29,9 @@ description: 평서문 기록 규약의 어휘 규칙 문서. 정확한 용어, 
 
 외래어는 국어 안에서 원어나 번역어와 다른 고유한 뜻을 갖는다. 번역어로 바꾸면 뜻이 넓어지거나 다른 말과 겹쳐 독자가 그 개념을 떠올리지 못한다.
 
-### 설명
-
-- [vocabulary.md](../../../implementation/polishing/explanations/vocabulary.md) "고유한 뜻을 가진 외래어는 번역하지 않고 통용되는 음차를 쓴다"
-
 ## 번역어가 기존 용어와 겹치면 쓰지 않는다 `no-clashing-translation`
 
-### 설명
-
-- [vocabulary.md](../../../implementation/polishing/explanations/vocabulary.md) "번역어가 기존 용어와 겹치면 쓰지 않는다"
+번역어가 이미 다른 대상을 가리키는 용어와 같으면 한 말이 두 대상을 가리키게 되어, 독자가 어느 쪽인지 가리지 못한다.
 
 ## 한 문서 안과 그 분야에서 이미 쓰는 용어를 우선한다 `established-terms-first`
 
@@ -46,23 +40,15 @@ description: 평서문 기록 규약의 어휘 규칙 문서. 정확한 용어, 
 
 ## 우리말이 같은 뜻을 정확히 담으면 우리말을 쓴다 `korean-first`
 
-### 설명
-
-- [vocabulary.md](../../../implementation/polishing/explanations/vocabulary.md) "우리말이 같은 뜻을 정확히 담으면 우리말을 쓴다"
+일반 문맥에서 우리말과 뜻이 같은 외래어는 정확함을 더하지 않고 치장이 된다. 외래어가 고유한 대상을 가리키면 `established-loanwords`를 따른다.
 
 ## 명령어, 식별자, 제품 고유명사는 원문 표기 그대로 쓴다 `original-notation`
 
-### 설명
-
-- [vocabulary.md](../../../implementation/polishing/explanations/vocabulary.md) "명령어, 식별자, 제품 고유명사는 원문 표기 그대로 쓴다"
+명령과 식별자는 입력할 그대로 적어야 실행하고 찾을 수 있다. 제품 이름과 그 제품의 기능 명칭을 옮기거나 번역하면 가리키는 대상을 잃는다.
 
 ## 음차 표기는 의미가 손상되지 않는 한 외래어 표기법을 따른다 `loanword-orthography`
 
 표기법이나 공식 권고를 따르면 실무에서 굳은 뜻이 흐려지는 경우에는 의미 전달을 우선해 실무의 표기를 쓰고, 그 문서 안에서 표기를 하나로 통일한다. 공식 권고가 전문 분야 실무에서 굳은 쓰임까지 늘 반영하지는 않기 때문이다.
-
-### 설명
-
-- [vocabulary.md](../../../implementation/polishing/explanations/vocabulary.md) "음차 표기는 의미가 손상되지 않는 한 외래어 표기법을 따른다"
 
 ## 맥락에 맞는 정확한 동사와 실제로 통용되는 어휘를 쓴다 `common-usage-words`
 
@@ -76,25 +62,13 @@ description: 평서문 기록 규약의 어휘 규칙 문서. 정확한 용어, 
 
 고유어라는 이유로 낱말을 고르지 않는다. 같은 뜻에서 한자어가 더 널리 쓰이면 한자어를 쓴다.
 
-### 설명
-
-- [vocabulary.md](../../../implementation/polishing/explanations/vocabulary.md) "예스럽거나 문어투가 강한 드문 낱말을 고르지 않는다"
-
 ## 용어를 한 단어로 잘라 직역하지 않는다 `no-truncated-term`
 
 여러 단어로 된 용어는 통용되는 한국어 용어 전체를 쓴다. 한 단어만 떼어 옮기면 일반어로 읽혀 개념이 사라진다. 번역어가 뜻을 넓혀 개념을 잃게 하는 경우를 다룬 `established-loanwords`와 같은 원리다.
 
-### 설명
-
-- [vocabulary.md](../../../implementation/polishing/explanations/vocabulary.md) "용어를 한 단어로 잘라 직역하지 않는다"
-
 ## 통용되는 개념어가 있으면 따로 이름을 짓지 않는다 `no-coined-names`
 
 어떤 일을 가리키는 통용 개념어가 있으면 그 말을 쓴다. 그 일의 한 갈래를 구분하려고 새 이름을 지으면, 읽는 사람은 새 이름이 무엇인지 따로 배워야 하고 통용 개념어와의 관계도 흐려진다. 갈래는 통용 개념어에 단계나 범위를 붙여 구분한다.
-
-### 설명
-
-- [vocabulary.md](../../../implementation/polishing/explanations/vocabulary.md) "통용되는 개념어가 있으면 따로 이름을 짓지 않는다"
 
 ## 상대의 어휘를 그대로 따르기보다 정확한 단어를 쓴다 `own-precise-words`
 
@@ -105,10 +79,6 @@ description: 평서문 기록 규약의 어휘 규칙 문서. 정확한 용어, 
 상대가 쓴 표현이 통용되지 않으면, 그 사람이나 워크스페이스의 고유 표현으로 여겨 받아 쓰지 않는다. 같은 뜻의 통용 표현을 쓴다. 통용 개념어를 두고 새 이름을 짓는 일은 글쓴이가 말을 만드는 문제이고, 이 규정은 상대의 말을 가져다 쓰는 문제다. 창작에서 인물이나 화자의 말투로 쓰는 표현은 이 규정의 대상이 아니다.
 
 - 상대가 쓴 비표준 표현을 그 사람이나 워크스페이스의 고유 표현으로 여겨 따라 쓰지 않는다. 이 조항은 부정확한 용어가 아니라, 뜻은 통해도 통용되지 않는 표현을 가져다 쓰는 문제를 다룬다. 창작이 아닌 글에서는 같은 뜻의 통용 표현을 쓴다.
-
-### 설명
-
-- [vocabulary.md](../../../implementation/polishing/explanations/vocabulary.md) "상대가 쓴 비표준 표현을 차용하지 않는다"
 
 ## "짚다"는 사람을 여격으로 받지 않는다 `jipda`
 
@@ -127,10 +97,6 @@ description: 평서문 기록 규약의 어휘 규칙 문서. 정확한 용어, 
 짚고[ \t]*넘어
 ```
 
-### 설명
-
-- [vocabulary.md](../../../implementation/polishing/explanations/vocabulary.md) ""짚다"는 사람을 여격으로 받지 않는다"
-
 ## "국면"은 전후의 변화가 함축될 때만 쓴다 `gukmyeon`
 
 "국면"은 일이 전개되는 흐름 속의 한 단계를 뜻해, 앞뒤 단계와 달라진 상태라는 함의를 가진다. 전후의 변화 없이 어떤 조건이나 처지를 말할 때는 "경우", "상황"을 쓴다.
@@ -140,10 +106,6 @@ description: 평서문 기록 규약의 어휘 규칙 문서. 정확한 용어, 
 ```regex
 국면
 ```
-
-### 설명
-
-- [vocabulary.md](../../../implementation/polishing/explanations/vocabulary.md) ""국면"은 전후의 변화가 함축될 때만 쓴다"
 
 ## '따로, 다른'의 뜻으로 "별"을 홀로 쓰지 않는다 `byeol`
 
@@ -161,10 +123,6 @@ description: 평서문 기록 규약의 어휘 규칙 문서. 정확한 용어, 
 ```regex
 (?<![가-힣A-Za-z0-9)\]])별 (?![가-힣]+(?:[ \t]+[가-힣]+)?[ \t]*(?:없|않|아니|못|안[ \t]))(?=[가-힣])
 ```
-
-### 설명
-
-- [vocabulary.md](../../../implementation/polishing/explanations/vocabulary.md) "'따로, 다른'의 뜻으로 "별"을 홀로 쓰지 않는다"
 
 ## 어감 차이가 미묘한 한국어 표현을 고르게 할 때는 여러 후보를 제시한다 `expression-candidates`
 

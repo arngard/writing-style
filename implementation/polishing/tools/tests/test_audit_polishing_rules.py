@@ -56,7 +56,8 @@ class AuditExtensionTest(unittest.TestCase):
 
     def test_pending_becomes_violation_when_complete(self):
         complete(self.fx)
-        self.fx.rules("reference", "# 참조\n\n## 표지 형태 `marker-form`\n\n본문.\n")
+        # 기계 규칙 marker-form.json의 rule 값이 가리키는 규칙이 사라진다.
+        self.fx.rules("reference", "# 참조\n\n## 다른 규칙 `other-ref`\n\n본문.\n")
         found = run_ext(self.fx.root)
         self.assertIn("violation", [s for s, _p, _m in found])
         self.assertTrue(any("marker-form.json" in p for _s, p, _m in found))
@@ -83,7 +84,7 @@ class AuditExtensionTest(unittest.TestCase):
                       '{"rule": "other-name", "replacements": [{"find": "a", "replace": "b"}],'
                       ' "apply_in": ["prose"]}')
         msgs = [m for s, _p, m in run_ext(self.fx.root) if s == "violation"]
-        self.assertTrue(any("rule 값이 `other-name`" in m for m in msgs), msgs)
+        self.assertTrue(any("rule 값 `other-name`의 규칙 절이 규칙 문서에 없다" in m for m in msgs), msgs)
 
     def test_invalid_mechanical_json(self):
         complete(self.fx)
@@ -92,20 +93,22 @@ class AuditExtensionTest(unittest.TestCase):
         self.assertIn(("violation", core.MECHANICAL_DIR_REL + "/broken.json"),
                       [(s, p) for s, p, _m in found])
 
-    def test_explanation_both_directions(self):
+    def test_malformed_rule_line_is_violation(self):
         complete(self.fx)
-        # 규칙 줄이 다른 규칙을 가리킨다.
         self.fx.write(core.EXPLANATIONS_DIR_REL + "/vocabulary.md",
-                      "# 설명\n\n## 예시 낱말\n\n규칙: `indented-pattern`\n\n## 외톨이\n\n규칙: `rule-1`\n")
-        msgs = [m for s, _p, m in run_ext(self.fx.root) if s == "violation"]
-        self.assertTrue(any("규칙 줄이 `sample-word`이 아니다" in m for m in msgs), msgs)
-        self.assertTrue(any("\"외톨이\"을 규칙 `rule-1`" in m for m in msgs), msgs)
+                      "# 설명\n\n## 예시 낱말\n\n규칙: sample-word\n")
+        found = [(s, m) for s, _p, m in run_ext(self.fx.root) if s == "violation"]
+        self.assertTrue(any("5행 규칙 줄" in m for _s, m in found), found)
 
-    def test_explanation_section_missing(self):
+    def test_explanation_rule_must_exist(self):
         complete(self.fx)
-        self.fx.write(core.EXPLANATIONS_DIR_REL + "/vocabulary.md", "# 설명\n\n## 다른 절\n\n본문\n")
-        msgs = [m for s, _p, m in run_ext(self.fx.root) if s == "violation"]
-        self.assertTrue(any("\"예시 낱말\"이" in m and "없다" in m for m in msgs), msgs)
+        self.fx.write(core.EXPLANATIONS_DIR_REL + "/vocabulary.md",
+                      "# 설명\n\n## 예시 낱말\n\n규칙: `sample-word`\n\n## 외톨이\n\n규칙: `no-such-rule`\n"
+                      "\n## 규칙 줄 없는 절\n\n본문\n")
+        found = run_ext(self.fx.root)
+        self.assertEqual([(s, p) for s, p, _m in found],
+                         [("violation", core.EXPLANATIONS_DIR_REL + "/vocabulary.md")])
+        self.assertIn("\"외톨이\"의 규칙 `no-such-rule`이 규칙 문서에 없다", found[0][2])
 
     def test_polishing_doc_links(self):
         complete(self.fx)
