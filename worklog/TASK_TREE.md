@@ -47,4 +47,4 @@ description: 작업의 계층 구조와 다음 작업 포인터
 
 
 - [ ] 다음 상류 흡수 뒤 분량 경고 해소와 명세 덮어쓰기 삭제를 확인한다
-  - 설명: 상류가 분량 상한을 5,000자로 올리고, 미시 설계 결정의 자리와 명세 초안(`status: 초안`)의 자리를 명세 규범에 정했다. 이 레포는 아직 흡수하지 않아 자체 감사가 옛 3,000자 상한으로 size 경고를 낸다. 2026-12-19에 닫은 "윤문 도구 개편으로 생긴 분량 경고 3건과 절 참조 경고 판정"은 새 상한을 전제로 닫았다. 흡수 뒤 자체 감사에서 `plain-prose-rules/reference.md`, `README.en.md`, `TASK_TREE.md`의 size 경고가 사라졌는지 확인한다. 같은 흡수 뒤 [specification/AGENTS.md](../epistemic-structure/specification/AGENTS.md)의 덮어쓰기 항목(미시 설계 결정의 근거, 초안의 자리)이 상류 사본과 같아지면 지운다.
+  - 설명: 상류가 분량 상한을 5,000자로 올리고 미시 설계 결정과 명세 초안(`status: 초안`)의 자리를 명세 규범에 정했다. 2026-12-19에 분량 경고 판정 노드를 흡수 전인데도 새 상한 전제로 닫았다. 흡수 뒤 `plain-prose-rules/reference.md`, `vocabulary.md`, `README.en.md`, `TASK_TREE.md`의 size 경고가 사라졌는지 보고, [specification/AGENTS.md](../epistemic-structure/specification/AGENTS.md)의 덮어쓰기 두 항목이 상류 사본과 같아지면 지운다.
