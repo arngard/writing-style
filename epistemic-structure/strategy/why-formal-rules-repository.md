@@ -26,7 +26,7 @@ importance 상: 이 레포의 규약은 사용자의 다른 모든 글쓰기와 
 
 ### 포함 범위
 
-- 갈래별 정식 규약과 그 근거. 갈래는 [ontology/writing-genres.md](../ontology/writing-genres.md)가 정의한다.
+- 갈래별 정식 규약과 그 근거. 갈래는 [ontology/abstract/writing-genres.md](../ontology/abstract/writing-genres.md)가 정의한다.
 - 규칙의 예시, 규약을 글에 적용하는 윤문 도구와 윤문 절차.
 - 써 본 글의 회고와 거기서 얻은 교훈.
 - 외부 글쓰기 지침과 문체론의 검토.
@@ -38,7 +38,7 @@ importance 상: 이 레포의 규약은 사용자의 다른 모든 글쓰기와 
 
 ### 정식 규약과 약식 규칙의 관계
 
-용어 정의는 [ontology/formal-and-short-rules.md](../ontology/formal-and-short-rules.md)에 있다. 약식 규칙은 매 작업에 적용하는 요지이고, 이 레포는 그 근거와 전체 규정을 담는다. 두 쪽은 의도적으로 내용이 겹친다. 약식 규칙의 본문 SSOT(single source of truth)는 각자의 자리(공통 지침은 그 설치 원본, 스캐폴드 문서 작성 규약은 스캐폴드)에 그대로 둔다.
+용어 정의는 [정식 규약](../ontology/entity/formal-rules.md)과 [약식 규칙](../ontology/entity/short-rules.md)에 있다. 약식 규칙은 매 작업에 적용하는 요지이고, 이 레포는 그 근거와 전체 규정을 담는다. 두 쪽은 의도적으로 내용이 겹친다. 약식 규칙의 본문 SSOT(single source of truth)는 각자의 자리(공통 지침은 그 설치 원본, 스캐폴드 문서 작성 규약은 스캐폴드)에 그대로 둔다.
 
 ### 외부 독자
 
