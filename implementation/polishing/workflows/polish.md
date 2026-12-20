@@ -11,7 +11,7 @@ description: 글을 평서문 기록 규약에 맞게 고치는 윤문 절차. �
 
 ## 순서
 
-1. 갈래를 정한다. 갈래 정의는 [writing-genres.md](../../../epistemic-structure/ontology/writing-genres.md)에 있다. 갈래 규약이 아직 없는 갈래(회고, 창작, 주석)는 사실 서술 부분에 평서문 기록 규약을 적용한다 (ref: [plain-prose-rules.md](../../../epistemic-structure/specification/plain-prose-rules.md)).
+1. 갈래를 정한다. 갈래 정의는 [writing-genres.md](../../../epistemic-structure/ontology/abstract/writing-genres.md)에 있다. 갈래 규약이 아직 없는 갈래(회고, 창작, 주석)는 사실 서술 부분에 평서문 기록 규약을 적용한다 (ref: [plain-prose-rules.md](../../../epistemic-structure/specification/plain-prose-rules.md)).
 2. 고치기 전 원본을 보관한다. 이후 모든 대조의 기준이다. 보관본은 대상 글이 있는 쪽의 임시 자리에 두고 이 레포에 남기지 않는다.
 3. 기계 수정과 그 전후의 보존 검사를 한다.
    - `python <도구>/fix.py <글> --write`로 고친다. 파일이 아니면 `python <도구>/fix.py -`의 표준 출력을 받는다.

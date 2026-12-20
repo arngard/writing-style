@@ -13,11 +13,11 @@ description: 사용자의 모든 글쓰기에 대한 정식 규약 워크스페�
 
 ## 이 레포를 기준으로 윤문할 때
 
-윤문은 이미 쓴 글의 뜻을 유지하면서 표현, 문장, 구성을 다듬는 일이다. 내용의 사실관계를 새로 조사하거나 주장을 바꾸는 일은 윤문이 아니라 개정이다. 정의는 [epistemic-structure/ontology/polishing.md](epistemic-structure/ontology/polishing.md)에 있다.
+윤문은 이미 쓴 글의 뜻을 유지하면서 표현, 문장, 구성을 다듬는 일이다. 내용의 사실관계를 새로 조사하거나 주장을 바꾸는 일은 윤문이 아니라 개정이다. 정의는 [epistemic-structure/ontology/entity/polishing.md](epistemic-structure/ontology/entity/polishing.md)에 있다.
 
 다른 레포의 글을 윤문하는 에이전트는 윤문 절차 [implementation/polishing/workflows/polish.md](implementation/polishing/workflows/polish.md)를 따른다. 글을 고치지 않고 규약에 어긋난 자리의 리포트만 받을 때는 검출 절차 [implementation/polishing/workflows/detect.md](implementation/polishing/workflows/detect.md)를 따른다.
 
-고칠 글의 갈래를 먼저 정한다. 갈래 정의는 [epistemic-structure/ontology/writing-genres.md](epistemic-structure/ontology/writing-genres.md)에 있다. 갈래마다 따르는 규약 파일은 다음과 같다.
+고칠 글의 갈래를 먼저 정한다. 갈래 정의는 [epistemic-structure/ontology/abstract/writing-genres.md](epistemic-structure/ontology/abstract/writing-genres.md)에 있다. 갈래마다 따르는 규약 파일은 다음과 같다.
 
 | 갈래 | 규약 파일 |
 |------|-----------|

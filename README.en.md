@@ -13,11 +13,11 @@ A workspace that researches, reviews, and specifies the formal rules for all of 
 
 ## When polishing text against this repository
 
-Polishing (윤문) means refining the expression, sentences, and structure of existing text while keeping its meaning. Newly researching the facts of the content or changing its claims is not polishing but amendment (개정). The definition is in [epistemic-structure/ontology/polishing.md](epistemic-structure/ontology/polishing.md).
+Polishing (윤문) means refining the expression, sentences, and structure of existing text while keeping its meaning. Newly researching the facts of the content or changing its claims is not polishing but amendment (개정). The definition is in [epistemic-structure/ontology/entity/polishing.md](epistemic-structure/ontology/entity/polishing.md).
 
 An agent polishing text in another repository follows the polishing workflow [implementation/polishing/workflows/polish.md](implementation/polishing/workflows/polish.md). To get only a report of places that break the rules, without changing the text, follow the detection workflow [implementation/polishing/workflows/detect.md](implementation/polishing/workflows/detect.md).
 
-First determine the genre of the text. Genres are defined in [epistemic-structure/ontology/writing-genres.md](epistemic-structure/ontology/writing-genres.md). The rule files for each genre are as follows.
+First determine the genre of the text. Genres are defined in [epistemic-structure/ontology/abstract/writing-genres.md](epistemic-structure/ontology/abstract/writing-genres.md). The rule files for each genre are as follows.
 
 | Genre | Rule files |
 |-------|------------|
