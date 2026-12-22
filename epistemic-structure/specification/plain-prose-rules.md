@@ -1,13 +1,13 @@
 ---
 date created: 2026-10-21
-date modified: 2026-12-19
+date modified: 2026-12-22
 tags: [specification, 평서문, 규약, 윤문]
 description: 평서문 기록의 정식 규약. 절마다 원리 요지와 규칙 문서 링크를 둔다. 어휘, 문장, 서식, 개조식과 줄글, 참조, 구성, 요약, 사실과 의견 구분, 문서 시간성, 기존 글 수정, 자연스러움 검토
 ---
 
 # 평서문 기록은 정확하고 담백하게, 정보를 잃지 않게 쓴다
 
-평서문 기록(문서, 보고, 분석, 커밋 메시지, 사실과 판단을 전하는 대화 응답)의 정식 규약. 창작과 회고는 갈래가 달라 별도 규약을 둔다. 갈래 정의는 [writing-genres.md](../ontology/abstract/writing-genres.md). 한 글이 여러 갈래에 걸치면 주된 목적의 갈래 규약을 따르고, 부분마다 해당 갈래 규약을 겹쳐 적용한다. 회고 안의 사실 서술처럼 다른 갈래의 글에 든 사실 서술에는 이 규약을 적용한다. 조항은 모두 [plain-prose-rules/](plain-prose-rules/AGENTS.md)의 규칙 문서에 두고, 여기에는 절마다 원리 요지와 규칙 문서 링크를 둔다. 규칙 문서도 이 규약의 일부라 함께 읽는다. 응답의 압축보다 기록의 보존을 우선하는 근거와 기각안은 [why-preserve-over-compress.md](../strategy/why-preserve-over-compress.md)에 있다.
+[평서문 기록](../ontology/entity/plain-prose-records.md)(문서, 보고, 분석, 커밋 메시지, 사실과 판단을 전하는 대화 응답)의 [정식 규약](../ontology/entity/formal-rules.md). 회고, 창작, 주석은 갈래가 달라 이 규약의 대상이 아니며, 그 갈래의 규약은 아직 없다. 갈래 정의는 [writing-genres.md](../ontology/abstract/writing-genres.md). 한 글이 여러 갈래에 걸치면 주된 목적의 갈래 규약을 따르고, 부분마다 해당 갈래 규약을 겹쳐 적용한다. 회고 안의 사실 서술처럼 다른 갈래의 글에 든 사실 서술에는 이 규약을 적용한다. 조항은 모두 [plain-prose-rules/](plain-prose-rules/AGENTS.md)의 규칙 문서에 두고, 여기에는 절마다 원리 요지와 규칙 문서 링크를 둔다. 규칙 문서도 이 규약의 일부라 함께 읽는다. 응답의 압축보다 기록의 보존을 우선하는 근거와 기각안은 [why-preserve-over-compress.md](../strategy/why-preserve-over-compress.md)에 있다.
 
 ## 어휘는 정확성을 우선한다
 

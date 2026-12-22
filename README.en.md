@@ -43,7 +43,7 @@ When polishing plain-prose records, read the following rule documents at the tim
 
 When the reason for a rule is needed, find the rationale documents through the document list in [epistemic-structure/strategy/INDEX.md](epistemic-structure/strategy/INDEX.md).
 
-The target of polishing is the text in that repository; this repository is read only. If this repository's rules and the short-form rules the target repository follows disagree, get the user's decision before polishing. If you find something to fix in this repository's rules, hand it over as work for this repository.
+The target of polishing is the text in that repository; this repository is read only. If this repository's rules and the short-form rules the target repository follows disagree, get the user's decision before polishing. Where this repository has no rule, follow the short-form rules of the target repository. If you find something to fix in this repository's rules, hand it over as work for this repository.
 
 ## Structure
 

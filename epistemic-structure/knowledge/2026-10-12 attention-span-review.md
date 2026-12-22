@@ -31,3 +31,7 @@ description: 외부 출력 스타일 Attention Span을 사용자 지침과 대�
 - 하네스 코드 `benchmarks/harness/scannability.py`의 `answer_first`는 첫 비어 있지 않은 줄이 `**`로 시작하는지만 검사한다(직접 확인). 따라서 75%는 첫 줄이 굵은 글씨로 시작하는 비율이다.
 - 조사 에이전트 보고에 따르면 단축률은 문자 수 기준이고, 정보 보존도와 이해도는 측정하지 않았으며, 벤치마크 문서도 사람 대상 이해도 연구를 대체하지 못한다고 밝힌다.
 - 조사 에이전트 보고에 따르면 README의 축약 예시는 출처 없는 "약 90%" 수치를 제시하고, 원문 판본의 트랜잭션과 일관성 논점을 빼먹는다.
+
+## 출처
+
+- GitHub 저장소 alexgreensh/attention-span v0.8, `benchmarks/harness/scannability.py`, 조사 에이전트의 보고. 발견 일자는 2026-10-12다.

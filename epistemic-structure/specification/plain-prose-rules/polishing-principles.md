@@ -1,13 +1,13 @@
 ---
 date created: 2026-11-23
-date modified: 2026-11-23
+date modified: 2026-12-22
 tags: [specification, 평서문, 규약, 윤문]
 description: 평서문 기록 규약의 윤문 원칙 규칙 문서. 모든 규칙 문서의 검토자가 함께 읽는다. 기존 글을 고칠 때 원문의 근거를 지키는 법과 자연스러움 검토
 ---
 
 # 기존 글은 원문의 근거를 지키며 고치고, 자연스러움은 다른 검토자가 본다
 
-평서문 기록 규약 [plain-prose-rules.md](../plain-prose-rules.md)의 윤문 원칙 조항이다. 다른 규칙 문서를 맡은 검토자도 이 문서를 함께 읽는다.
+평서문 기록 규약 [plain-prose-rules.md](../plain-prose-rules.md)의 [윤문](../../ontology/entity/polishing.md) 원칙 조항이다. 다른 규칙 문서를 맡은 검토자도 이 문서를 함께 읽는다.
 
 ## 지시가 기존 지침과 부딪치면 지침을 뒤집기 전에 적용 범위를 좁히라는 뜻인지 먼저 따진다 `narrow-before-overturn`
 

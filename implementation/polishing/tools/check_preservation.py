@@ -101,6 +101,7 @@ def compare(before: str, after: str):
     return diffs, b_non != a_non
 
 
+# 명세: epistemic-structure/specification/polishing-procedure.md "글의 일부만 고칠 때는 원본의 줄 범위만 윤문한다"
 def check_range(before, after, lines):
     """범위 밖 보존을 확인하고 고친 글에서의 현재 범위를 돌려준다.
 

@@ -1,6 +1,6 @@
 ---
 date created: 2026-10-21
-date modified: 2026-12-20
+date modified: 2026-12-22
 tags: [규칙, 배치, 범주, 구조]
 description: 글쓰기 지식을 다섯 범주와 구현 영역 중 어디에 두는지의 배치 규범
 ---
@@ -30,7 +30,7 @@ description: 글쓰기 지식을 다섯 범주와 구현 영역 중 어디에 �
 
 ## 회고 문서는 결과를 규정에 반영하면 지운다
 
-회고는 어떤 생산물을 두고 집중해서 돌아볼 때 가끔 쓴다. 써 본 글에 대한 판단과 교훈이라 전략 범주에 둔다. 회고 문서는 분석, 개선 계획, 적용을 거치고, 결과가 `specification`의 해당 갈래 규약에 반영되면 지운다. 회고 문서는 쌓아 두는 기록이 아니라 반영이 끝날 때까지만 있는 작업 문서이고, 남길 교훈은 반영된 규정에 있다.
+회고는 써 본 글이나 만든 구조에 대한 판단과 교훈이라 전략 범주에 둔다. 회고 문서는 분석, 개선 계획, 적용을 거치고, 결과가 규정이나 구조에 반영되면 사용자의 확인을 받아 지운다. 남길 교훈은 반영된 규정에 있다.
 
 ## 구현 영역은 규약을 글에 적용하는 수단을 담는다
 
@@ -42,4 +42,4 @@ description: 글쓰기 지식을 다섯 범주와 구현 영역 중 어디에 �
 
 ## 외부 독자를 위한 문서는 진입점에서 닿게 둔다
 
-다른 레포의 윤문 에이전트는 [README.md](../../README.md)에서 들어온다. 새 규약이나 규칙 문서를 추가하면 README의 읽는 순서와 [specification/INDEX.md](../specification/INDEX.md)의 문서 목록에서 닿는지 확인한다. 배치 원칙의 일반론은 [audience-aware-document-placement.md](../../AGENTS/audience-aware-document-placement.md)다.
+다른 레포의 윤문 에이전트는 [README.md](../../README.md)에서 들어온다. 새 규약이나 규칙 문서를 추가하면 README의 갈래별 규약 파일 표와 규칙 문서 표(영어판의 같은 표 포함), [specification/INDEX.md](../specification/INDEX.md)의 문서 목록에서 닿는지 확인한다. 배치 원칙의 일반론은 [audience-aware-document-placement.md](../../AGENTS/audience-aware-document-placement.md)다.

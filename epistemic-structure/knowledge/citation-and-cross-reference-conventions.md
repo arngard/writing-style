@@ -1,6 +1,6 @@
 ---
 date created: 2026-10-24
-date modified: 2026-11-06
+date modified: 2026-12-22
 tags: [knowledge, 참조, 인용, 외부관례]
 description: 학술, 법률, 백과사전, 코드 문서 주석에서 다른 글을 가리키는 표기의 외부 관례
 ---
@@ -46,6 +46,10 @@ description: 학술, 법률, 백과사전, 코드 문서 주석에서 다른 글
 
 - KDoc은 Javadoc식 블록 태그를 쓰며, `@see` 태그로 다른 함수나 클래스 같은 요소를 가리킨다.[^kdoc]
 - Swift의 문서 주석은 `- SeeAlso:` 형태의 필드를 쓴다. DocC 이전 방식의 표기이며, 현재 DocC가 이를 어떻게 표시하는지는 확인하지 못했다.[^swiftrocks][^swift-markdown]
+
+## 출처
+
+발견 일자는 모두 2026-10-24이고, 문장마다의 출처는 각주에 있다.
 
 [^cf-wiki]: ref: [Cf. - Wikipedia](https://en.wikipedia.org/wiki/Cf.)
 [^sbl]: ref: [cf see also - SBL Handbook of Style](https://sblhs2.com/2017/01/12/cf-see-also/)

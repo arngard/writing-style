@@ -2,6 +2,7 @@
 
 # epistemic-structure/ontology/entity 색인
 
-- [formal-rules.md](formal-rules.md) - 정식 규약의 정의와 약식 규칙과의 구분
+- [formal-rules.md](formal-rules.md) - 정식 규약의 정의와 구성 부분, 약식 규칙과의 구분
+- [plain-prose-records.md](plain-prose-records.md) - 평서문 기록의 정의와 다른 갈래와 엇갈리는 경우의 판정
 - [polishing.md](polishing.md) - 윤문의 정의와 개정과의 구분, 영어 번역어
 - [short-rules.md](short-rules.md) - 약식 규칙의 정의
