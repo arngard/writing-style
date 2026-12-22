@@ -12,7 +12,7 @@ description: 작업의 계층 구조와 다음 작업 포인터
 
 - [/] 워크스페이스 초기 세팅
   - 설명: 이 단계의 모든 "선정/작성" 작업은 사용자 입력 없이 채울 수 없다. AI는 각 작업 전에 필요한 정보를 사용자에게 인터뷰하여 확보한다. 추측으로 채우지 않는다. ref: [epistemic-rules.md](../AGENTS/epistemic-rules.md) "비협상 게이트".
-  - [ ] 상류 연결과 채택 방식 기록
+  - [x] 상류 연결과 채택 방식 기록
     - 설명: 원본은 이미 `upstream` 원격으로 연결돼 있다. 고른 방식과 이유를 [epistemic-structure/strategy/](../epistemic-structure/strategy/AGENTS.md)에 남긴다.
     - 설명: 상류와 연결한 워크스페이스라 `.md` 파일의 날짜를 일괄로 바꾸지 않는다(바꾸면 상류 머지마다 충돌한다). 채택 방식별 처리는 [document-temporality.md](../AGENTS/epistemic-rules/document-temporality.md) "출고 문서의 날짜".
   - [ ] 감사 주기 값 검토
@@ -39,4 +39,5 @@ description: 작업의 계층 구조와 다음 작업 포인터
 - [ ] macOS와 Python 3.9에서 윤문 도구 시험을 돌려 확인한다
   - 설명: 2026-11-24 윤문 속도 개선(검토 묶음, `--lines` 범위 옵션)은 Windows의 Python 3.15에서만 시험을 돌렸고, Python 3.9는 구문 검사만 했다. macOS 머신에서 `python3 -B -m unittest discover -s implementation/polishing/tools/tests -v`를, 가능하면 Python 3.9로 돌린다.
 - [/] 문서로 닫을 수 있는 열린 작업을 마감한다
+  - 설명: 사용자 입력 없이 레포의 기록과 상류 문서만으로 닫을 수 있는 열린 노드를 한 번에 닫는다. 저마다 작고 모두 작업 트리와 진입 문서를 함께 고치므로 한 브랜치로 묶는다.
   - 브랜치: docs/261223-close-documentable-nodes (워크트리: ../writing-style.worktrees/docs-261223-close-documentable-nodes)

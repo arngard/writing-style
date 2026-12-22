@@ -7,3 +7,4 @@
 - [why-formal-rules-repository.md](why-formal-rules-repository.md) - 모든 글쓰기의 정식 규약을 이 레포에 따로 두고 그 포함, 미포함 범위와 약식 규칙과의 관계를 정한 프로젝트 수준 결정
 - [why-preserve-over-compress.md](why-preserve-over-compress.md) - 정식 규약이 응답의 압축보다 기록의 보존을 우선하는 근거와 기각안
 - [why-reference-markers-follow-reliance.md](why-reference-markers-follow-reliance.md) - 참조 표지를 이 문서가 대상에 기대는 방식으로 나누는 근거와 기각안
+- [why-upstream-linked.md](why-upstream-linked.md) - 이 레포가 스캐폴드의 이력을 이어받아 상류와 연결해 두고 개선을 머지로 받는 결정과 그 이유

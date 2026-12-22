@@ -18,7 +18,7 @@ tags: [규칙, 문서관리]
 
 이 레포(writing-style)는 사용자(아릉)의 모든 글쓰기에 대한 정식 규약을 연구, 회고, 규정하는 전문화 워크스페이스다. 대상은 평서문 기록(문서, 보고), 회고, 소설 같은 창작, 코드 주석과 커밋 메시지까지 사용자가 쓰는 모든 글이다. 다른 자리의 글쓰기 규칙(사용자 공통 지침, 스캐폴드 문서 작성 규약)은 약식 규칙이고, 이 레포가 그 근거와 전체 규정을 담는 정식 규약이다. 각 약식 규칙의 자리는 [short-rule-locations.md](epistemic-structure/specification/short-rule-locations.md)가 정리한다. 다른 레포에서 윤문할 때 윤문 에이전트가 이 레포를 기준으로 읽으며, 외부 독자의 진입점은 [README.md](README.md)다. 목적은 [epistemic-structure/direction/project-overview.md](epistemic-structure/direction/project-overview.md)에, 범위와 그 근거는 [epistemic-structure/strategy/why-formal-rules-repository.md](epistemic-structure/strategy/why-formal-rules-repository.md)에 있다.
 
-스캐폴드 템플릿을 `upstream`으로 상속한다. 위에서 가져온 상류 규범을 따르고, 상속한 규범을 바꾸거나 특수화할 때는 norm-authoring 스킬을 따른다.
+스캐폴드 템플릿을 `upstream`으로 상속한다. 이 방식을 쓰는 이유는 [why-upstream-linked.md](epistemic-structure/strategy/why-upstream-linked.md)에 있다. 위에서 가져온 상류 규범을 따르고, 상속한 규범을 바꾸거나 특수화할 때는 norm-authoring 스킬을 따른다.
 
 ## 이 워크스페이스의 규범
 
