@@ -9,22 +9,12 @@ description: 작업의 계층 구조와 다음 작업 포인터
 
 > 작업의 계층 구조와 다음 작업 포인터. 노드 유형, 표기, 갱신 규칙, 삭제 규칙은 [task-tree.md](AGENTS/epistemic-rules/task-tree.md)에 있다.
 
-
 - [/] 워크스페이스 초기 세팅
   - 설명: 이 단계의 모든 "선정/작성" 작업은 사용자 입력 없이 채울 수 없다. AI는 각 작업 전에 필요한 정보를 사용자에게 인터뷰하여 확보한다. 추측으로 채우지 않는다. ref: [epistemic-rules.md](../AGENTS/epistemic-rules.md) "비협상 게이트".
-  - [ ] 상류 연결과 채택 방식 기록
-    - 설명: 원본은 이미 `upstream` 원격으로 연결돼 있다. 고른 방식과 이유를 [epistemic-structure/strategy/](../epistemic-structure/strategy/AGENTS.md)에 남긴다.
-    - 설명: 상류와 연결한 워크스페이스라 `.md` 파일의 날짜를 일괄로 바꾸지 않는다(바꾸면 상류 머지마다 충돌한다). 채택 방식별 처리는 [document-temporality.md](../AGENTS/epistemic-rules/document-temporality.md) "출고 문서의 날짜".
-  - [ ] 감사 주기 값 검토
-    - 설명: [status-registry.md](AGENTS/epistemic-rules/status-registry.md) "주기 조건"의 값이 작업 빈도에 맞는지 검토한다. 바꿀 값이 있으면 [AGENTS.md](AGENTS.md)에 그 절의 형식으로 바꿀 행만 적은 표를 둔다. 표에 없는 행은 상류 표를 따른다.
   - [ ] 핵심 제약 목록 작성
     - 설명: [epistemic-structure/specification/core-constraints.md](../epistemic-structure/specification/core-constraints.md)의 "제약 목록" 절을 작성한다. 각 제약은 상세 문서와 링크로 연결한다. 작성 완료 후 문서 상단의 `[주의]` 주의문을 삭제한다.
   - [ ] 코딩 규약 확장
     - 설명: [epistemic-structure/specification/conventions.md](../epistemic-structure/specification/conventions.md)에 언어/빌드, 패키지 구조, 네이밍, 가시성, 의존성, 테스트 등 프로젝트 고유 규약을 추가한다. 작성 완료 후 문서 상단의 `[주의]` 주의문을 삭제한다.
-
-- [/] 2026-10-24 의미 감사 발견 사항 처리
-  - [ ] 독자 시점의 배치 원칙을 상류에 올린다
-    - 설명: [audience-aware-document-placement.md](../AGENTS/audience-aware-document-placement.md)는 도메인과 무관한 배치 원칙이라 상류에 반영할 일반 개선으로 판단했다(ref: [instance-specialization.md](../AGENTS/epistemic-rules/instance-specialization.md) "변경의 분기"). 최종 확인은 상류 머지 검토에서 받는다. 상류에 들어오면 이 레포의 문서와 루트 AGENTS.md의 등재를 지우고 그 문서를 가리키는 링크를 고친다.
 
 - [/] 2026-10-28 흡수 의미 정합 검토 발견 사항 처리
   - [ ] 정식 규약에 없는 상류 약식 규칙 조항을 들일지 정한다
