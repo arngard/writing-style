@@ -22,9 +22,9 @@ description: 작업의 계층 구조와 다음 작업 포인터
   - [ ] 코딩 규약 확장
     - 설명: [epistemic-structure/specification/conventions.md](../epistemic-structure/specification/conventions.md)에 언어/빌드, 패키지 구조, 네이밍, 가시성, 의존성, 테스트 등 프로젝트 고유 규약을 추가한다. 작성 완료 후 문서 상단의 `[주의]` 주의문을 삭제한다.
 
-- [/] 2026-10-24 의미 감사 발견 사항 처리
-  - [ ] 독자 시점의 배치 원칙을 상류에 올린다
-    - 설명: [audience-aware-document-placement.md](../AGENTS/audience-aware-document-placement.md)는 도메인과 무관한 배치 원칙이라 상류에 반영할 일반 개선으로 판단했다(ref: [instance-specialization.md](../AGENTS/epistemic-rules/instance-specialization.md) "변경의 분기"). 최종 확인은 상류 머지 검토에서 받는다. 상류에 들어오면 이 레포의 문서와 루트 AGENTS.md의 등재를 지우고 그 문서를 가리키는 링크를 고친다.
+- [x] 2026-10-24 의미 감사 발견 사항 처리
+  - [x] 독자 시점의 배치 원칙을 상류에 올린다
+    - 상태 상세: 상류는 원칙 가운데 한 단락만 [document-units.md](../AGENTS/epistemic-rules/document-units.md) "중복 금지"와 document-authoring 스킬에 받았다. 남은 내용은 그 단락과 겹치거나 범주를 내용으로 정하는 규칙과 부딪혀, 이 레포의 문서와 등재를 지웠다.
 
 - [/] 2026-10-28 흡수 의미 정합 검토 발견 사항 처리
   - [ ] 정식 규약에 없는 상류 약식 규칙 조항을 들일지 정한다

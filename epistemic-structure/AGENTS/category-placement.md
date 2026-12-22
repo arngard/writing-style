@@ -1,6 +1,6 @@
 ---
 date created: 2026-10-21
-date modified: 2026-12-22
+date modified: 2026-12-23
 tags: [규칙, 배치, 범주, 구조]
 description: 글쓰기 지식을 다섯 범주와 구현 영역 중 어디에 두는지의 배치 규범
 ---
@@ -42,4 +42,4 @@ description: 글쓰기 지식을 다섯 범주와 구현 영역 중 어디에 �
 
 ## 외부 독자를 위한 문서는 진입점에서 닿게 둔다
 
-다른 레포의 윤문 에이전트는 [README.md](../../README.md)에서 들어온다. 새 규약이나 규칙 문서를 추가하면 README의 갈래별 규약 파일 표와 규칙 문서 표(영어판의 같은 표 포함), [specification/INDEX.md](../specification/INDEX.md)의 문서 목록에서 닿는지 확인한다. 배치 원칙의 일반론은 [audience-aware-document-placement.md](../../AGENTS/audience-aware-document-placement.md)다.
+다른 레포의 윤문 에이전트는 [README.md](../../README.md)에서 들어온다. 새 규약이나 규칙 문서를 추가하면 README의 갈래별 규약 파일 표와 규칙 문서 표(영어판의 같은 표 포함), [specification/INDEX.md](../specification/INDEX.md)의 문서 목록에서 닿는지 확인한다. 자리를 내용으로 정하고 먼저 여는 문서에서 링크로 닿게 하는 일반 원칙은 상류 [document-units.md](../../AGENTS/epistemic-rules/document-units.md) "중복 금지"에 있다.
