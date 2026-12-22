@@ -1287,6 +1287,7 @@ def _expand(m: "re.Match", replace: str) -> str:
     return re.sub(r"\\([1-9])", lambda g: m.group(int(g.group(1))) or "", replace)
 
 
+# 명세: epistemic-structure/specification/polishing-procedure.md "글의 일부만 고칠 때는 원본의 줄 범위만 윤문한다"
 def apply_mechanical(text: str, rules: Sequence[MechanicalRule],
                      lines: Optional[LineRange] = None) -> Tuple[str, List[Change]]:
     """기계 규칙을 적힌 순서대로 한 번씩 적용한다.

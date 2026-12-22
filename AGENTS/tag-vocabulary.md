@@ -1,6 +1,6 @@
 ---
 date created: 2026-10-28
-date modified: 2026-11-23
+date modified: 2026-12-22
 tags: [규칙, 태그]
 description: 이 레포에서 합치거나 지우지 않기로 정한 태그와 그 이유
 ---
@@ -19,4 +19,4 @@ description: 이 레포에서 합치거나 지우지 않기로 정한 태그와 
 
 | 태그 | 지우지 않는 이유 |
 |------|------------------|
-| `specification`, `knowledge`, `ontology`, `strategy`, `implementation` | 범주에 따른 문서 계통 구조와 태그는 서로 별개의 분류 체계다. 범주 폴더에 있다는 이유로 같은 이름 태그를 지우지 않는다. 경로는 문서가 놓인 자리를 말하고 태그는 폴더와 독립으로 문서가 속한 의미 단위를 적는다(상류 [tags.md](epistemic-rules/tags.md) "태그의 역할"). 상류 스캐폴드와 다른 자손도 범주 이름 태그를 쓴다. |
+| `ontology`, `knowledge`, `direction`, `strategy`, `specification`, `implementation` | 범주에 따른 문서 계통 구조와 태그는 서로 별개의 분류 체계다. 범주 폴더에 있다는 이유로 같은 이름 태그를 지우지 않는다. 경로는 문서가 놓인 자리를 말하고 태그는 폴더와 독립으로 문서가 속한 의미 단위를 적는다(상류 [tags.md](epistemic-rules/tags.md) "태그의 역할"). 상류 스캐폴드와 다른 자손도 범주 이름 태그를 쓴다. |

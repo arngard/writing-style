@@ -1,6 +1,6 @@
 ---
 date created: 2026-12-20
-date modified: 2026-12-20
+date modified: 2026-12-22
 tags: [ontology, 규약]
 description: 약식 규칙의 정의
 ---
@@ -15,4 +15,5 @@ description: 약식 규칙의 정의
 
 ## 근거 자료
 
-- 옛 온톨로지 문서 `epistemic-structure/ontology/formal-and-short-rules.md`(2026-11-23 판, git 이력): 2026-12-20 새 형식으로 옮기며 읽음.
+- 두 개념을 처음 정한 커밋 f71bfc8(2026-10-21): 2026-12-22 확인.
+- `epistemic-structure/strategy/why-formal-rules-repository.md`(2026-12-22 판): 2026-12-22 확인.

@@ -1,6 +1,6 @@
 ---
 date created: 2026-10-24
-date modified: 2026-11-06
+date modified: 2026-12-22
 tags: [strategy, 참조, 표기]
 description: 참조 표지를 이 문서가 대상에 기대는 방식으로 나누는 근거와 기각안
 importance: 중
@@ -11,7 +11,7 @@ urgency: 중
 
 ## 상황
 
-옛 표기는 출처를 `cf.`(참고)와 `ref.`(근거)로 나눴다. 참고는 근거를 포함하는 상위 개념이라 두 범주가 배타적이지 않고, 근거를 가리킬 때도 더 넓은 `cf.`를 쓰게 된다. 사용자의 워크스페이스 레포 다섯 곳을 2026-10-24에 세어 보면 `cf. [`는 레포마다 수십에서 수천 건인데 `ref. [`는 3~7건이다. 표지의 원뜻도 어긋난다. `cf.`의 본래 뜻은 비교이고 `ref.`는 참조 일반의 약어다.
+옛 표기는 출처를 `cf.`(참고)와 `ref.`(근거)로 나눴다. 참고는 근거를 포함하는 상위 개념이라 두 범주가 배타적이지 않고, 근거를 가리킬 때도 더 넓은 `cf.`를 쓰게 된다. 사용자의 워크스페이스 레포 다섯 곳에서도 `cf.`가 `ref.`보다 훨씬 많이 쓰였다 (ref: [2026-10-24 옛 참조 표지 사용 빈도.md](../knowledge/2026-10-24%20옛%20참조%20표지%20사용%20빈도.md)). 표지의 원뜻도 어긋난다. `cf.`의 본래 뜻은 비교이고 `ref.`는 참조 일반의 약어다.
 
 이 레포의 글은 사람과 AI가 함께 읽는 아카이브로 쓰인다. 표지가 구분을 잃으면 독자는 따라 읽어야 할 링크와 건너뛰어도 될 링크를 표지만으로 구분할 수 없다.
 
@@ -52,3 +52,4 @@ urgency: 중
 
 - see: [plain-prose-rules.md](../specification/plain-prose-rules.md) "참조는 본문 링크를 우선하고 따로 둘 때 기대는 방식을 표지한다"
 - ref: [citation-and-cross-reference-conventions.md](../knowledge/citation-and-cross-reference-conventions.md)
+- ref: [project-overview.md](../direction/project-overview.md) - 사람과 AI가 함께 글을 쓰고 다듬게 한다는 목적. 표지는 둘 다 같은 뜻으로 읽어야 한다

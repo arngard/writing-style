@@ -47,6 +47,7 @@ GUIDE = (
 )
 
 
+# 명세: epistemic-structure/specification/polishing-procedure.md "글의 일부만 고칠 때는 원본의 줄 범위만 윤문한다"
 def range_guide(lines):
     return (
         f"- 범위 윤문이다. 대상 글의 {lines.first}-{lines.last}줄만 고친다. 나머지는 읽기"
