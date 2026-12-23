@@ -23,3 +23,5 @@ description: 작업의 계층 구조와 다음 작업 포인터
 
 - [ ] macOS와 Python 3.9에서 윤문 도구 시험을 돌려 확인한다
   - 설명: 2026-11-24 윤문 속도 개선(검토 묶음, `--lines` 범위 옵션)은 Windows의 Python 3.15에서만 시험을 돌렸고, Python 3.9는 구문 검사만 했다. macOS 머신에서 `python3 -B -m unittest discover -s implementation/polishing/tools/tests -v`를, 가능하면 Python 3.9로 돌린다.
+- [/] 상류 스캐폴드 0613f8f를 흡수한다
+  - 브랜치: chore/261223-upstream-0613f8f (워크트리: ../writing-style.worktrees/chore-261223-upstream-0613f8f)
