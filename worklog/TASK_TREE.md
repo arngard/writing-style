@@ -23,8 +23,9 @@ description: 작업의 계층 구조와 다음 작업 포인터
 
 - [/] 스크립트화와 트리거에 따른 일괄 윤문에 맞게 레포 구성을 바꾼다
   - 상태 상세: 규칙을 처리 방식에 따라 세 부류로 나눈 구성, 도구, 윤문 스킬 원본은 갖췄다. 남은 것은 다른 레포에서 윤문 도구를 호출하는 작업이다.
-  - [ ] 다른 레포에서 윤문 도구를 호출할 수 있게 한다
+  - [/] 다른 레포에서 윤문 도구를 호출할 수 있게 한다
     - 설명: 고칠 대상의 경로나 주소를 입력으로 받는다. 직접 고칠 수 없는 대상에는 수정안만 낸다. 스크립트와 스킬 워크플로의 핵심은 이 레포에 두고 밖에서는 호출만 한다. 밖에서 호출하는 쪽의 설치와 배치는 이 레포의 작업이 아니다.
+    - 브랜치: feature/261223-polish-from-other-repos (워크트리: ../writing-style.worktrees/feature-261223-polish-from-other-repos)
 
 - [ ] macOS와 Python 3.9에서 윤문 도구 시험을 돌려 확인한다
   - 설명: 2026-11-24 윤문 속도 개선(검토 묶음, `--lines` 범위 옵션)은 Windows의 Python 3.15에서만 시험을 돌렸고, Python 3.9는 구문 검사만 했다. macOS 머신에서 `python3 -B -m unittest discover -s implementation/polishing/tools/tests -v`를, 가능하면 Python 3.9로 돌린다.
