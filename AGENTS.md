@@ -1,6 +1,6 @@
 ---
 date created: 2026-04-18
-date modified: 2026-12-25
+date modified: 2026-12-26
 tags: [규칙, 문서관리]
 ---
 
@@ -34,4 +34,4 @@ writing-style 고유 규범:
 덮어쓰기와 보태기 목록:
 
 - 이 레포 문서의 평서문 기록 규약: 상류 [communication.md](AGENTS/epistemic-rules/communication.md) "문서 작성 스타일", "응답 언어", "대화 보고"와 [writing-style.md](AGENTS/epistemic-rules/writing-style.md), 그 하위 문서에서 겹치는 조항을 대체한다. 이 레포 자신의 평서문 기록(문서, 보고, 커밋 메시지)을 쓰거나 고칠 때 두 규약이 어긋나면 [plain-prose-rules.md](epistemic-structure/specification/plain-prose-rules.md)와 그 규칙 문서를 따른다. 정식 규약에 없는 상류 조항은 그대로 따른다.
-- 회고 문서의 삭제: 상류 [document-temporality.md](AGENTS/epistemic-rules/document-temporality.md) "날짜 프리픽스의 의미와 종결 신호"의 닫는 순서를 회고 문서에서 대체한다. 회고의 결과를 규정이나 구조에 반영했을 때 [category-placement.md](epistemic-structure/AGENTS/category-placement.md) "회고 문서는 결과를 규정에 반영하면 지운다"를 따른다.
+- 회고 문서의 삭제: 상류 [document-temporality.md](AGENTS/epistemic-rules/document-temporality.md) "날짜 프리픽스의 의미와 종결 신호"의 지우거나 닫는 기준과 순서를 회고 문서에서 대체한다. 회고의 결과를 규정이나 구조에 반영했을 때 [category-placement.md](epistemic-structure/AGENTS/category-placement.md) "회고 문서는 결과를 규정에 반영하면 지운다"를 따른다.
