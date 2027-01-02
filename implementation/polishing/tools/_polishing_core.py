@@ -166,12 +166,13 @@ def _git_root(path: Path) -> Optional[Path]:
 
 
 def is_reference_material(path_hint: Optional[str], input_path: Optional[Path]) -> bool:
-    """대상 글이 레포 루트 바로 아래 reference/<자료> 안의 원본인지 판정한다.
+    """대상 글이 레포의 evidence/reference/<자료> 안의 원본인지 판정한다.
 
-    reference/ 아래 원본은 원형 부호를 그대로 쓰는 영역이고 고치지 않는 원본이다.
+    자료 폴더를 레포 루트 바로 아래 reference/에 둔 레포도 같게 본다.
+    자료 폴더 아래 원본은 원형 부호를 그대로 쓰는 영역이고 고치지 않는 원본이다.
     대상 레포의 루트는 --path-hint가 상대 경로면 그 기준, 절대 경로나 실제 파일
     경로면 가장 가까운 .git이 있는 조상이다. 루트를 정하지 못하면 예외로 보지 않는다.
-    reference/AGENTS/는 규범 폴더이고, reference/ 바로 아래의 디스크립터(AGENTS.md,
+    자료 폴더의 AGENTS/는 규범 폴더이고, 자료 폴더 바로 아래의 디스크립터(AGENTS.md,
     CLAUDE.md)와 색인은 레포 자신의 문서라 예외가 아니다.
     """
     rel_parts: Optional[Tuple[str, ...]] = None
@@ -187,6 +188,8 @@ def is_reference_material(path_hint: Optional[str], input_path: Optional[Path]) 
         if root is None:
             return False
         rel_parts = absolute.relative_to(root).parts
+    if rel_parts and rel_parts[0] == "evidence":
+        rel_parts = rel_parts[1:]
     if not rel_parts or len(rel_parts) < 2 or rel_parts[0] != "reference":
         return False
     if rel_parts[1] == "AGENTS":
