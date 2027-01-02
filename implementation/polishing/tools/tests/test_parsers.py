@@ -105,6 +105,10 @@ class ExplanationDocTest(unittest.TestCase):
 class ReferenceMaterialTest(unittest.TestCase):
     def test_hint(self):
         self.assertTrue(core.is_reference_material("reference/자료/a.md", None))
+        self.assertTrue(core.is_reference_material("evidence/reference/자료/a.md", None))
+        self.assertFalse(core.is_reference_material("evidence/reference/AGENTS/a.md", None))
+        self.assertFalse(core.is_reference_material("evidence/reference/AGENTS.md", None))
+        self.assertFalse(core.is_reference_material("evidence/experiments/a.md", None))
         self.assertFalse(core.is_reference_material("reference/AGENTS/a.md", None))
         self.assertFalse(core.is_reference_material("reference/AGENTS.md", None))
         self.assertFalse(core.is_reference_material("docs/reference/a.md", None))
@@ -115,8 +119,10 @@ class ReferenceMaterialTest(unittest.TestCase):
         self.addCleanup(fx.cleanup)
         (fx.root / ".git").mkdir()
         p = fx.write("reference/자료/a.md", "x")
+        r = fx.write("evidence/reference/자료/a.md", "x")
         q = fx.write("docs/reference/b.md", "x")
         self.assertTrue(core.is_reference_material(None, p))
+        self.assertTrue(core.is_reference_material(None, r))
         self.assertFalse(core.is_reference_material(None, q))
 
 

@@ -14,7 +14,7 @@
   든 일치만 고친다. 범위가 글의 줄 수를 넘으면 도구 오류다.
 - 기계 규칙은 <루트>/implementation/polishing/mechanical/*.json이고 산문 영역에만
   적용한다. 규칙 문서는 읽지 않는다.
-- 대상이 레포 루트 바로 아래 reference/<자료> 안의 원본이면(--path-hint나 파일
+- 대상이 레포의 evidence/reference/<자료>나 루트 바로 아래 reference/<자료> 안의 원본이면(--path-hint나 파일
   경로로 판정) 고치지 않는다.
 
 종료 코드: 0 성공, 2 도구 오류(규칙 읽기 실패, 입력이나 출력 실패, 잘못된 인자).
